@@ -9,11 +9,11 @@
   "site_slug": "hong-kong",
   "lang": "en",
   "site_live": false,
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "window_days": 60,
   "total_site_jobs_str": "8.0M+",
-  "country_live_total": 1009,
-  "generated_at": "2026-11-28T00:55:01.850Z"
+  "country_live_total": 1008,
+  "generated_at": "2026-11-29T00:48:53.192Z"
  },
  "categories": [
   {
@@ -2387,57 +2387,6 @@
    "tier": "Entry-level"
   },
   {
-   "salary_display": "HK$20k–32k/mo*",
-   "id": "4385e96a080f87ad50fa724e33298387",
-   "source": "Workopia",
-   "company_name": "Morgan Stanley UK",
-   "company_hi_slug": "morgan-stanley",
-   "title": "Institutional Equity Division - Asia Quantitative & Derivative Strategies, Associate (hong Kong)",
-   "location": "Hong Kong",
-   "skills": "quantitative analysis , derivatives expertise",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-09-29T13:12:18.908Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/4385e96a080f87ad50fa724e33298387",
-   "category": "finance",
-   "tier": "Entry-level"
-  },
-  {
-   "salary_display": "HK$20k–32k/mo*",
-   "id": "50ece19cebc5b552333db566b113ffae",
-   "source": "Workopia",
-   "company_name": "SunLife",
-   "company_hi_slug": "sunlife",
-   "title": "Analyst, Business Continuity Management, Asia",
-   "location": "Hong Kong",
-   "skills": "Business Continuity Ma, Operational resilience",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-09-29T11:21:29.880Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/50ece19cebc5b552333db566b113ffae",
-   "category": "finance",
-   "tier": "Entry-level"
-  },
-  {
-   "salary_display": "HK$20k–32k/mo*",
-   "id": "563705892568797",
-   "source": "Workopia",
-   "company_name": "KERING EYEWEAR APAC LTD",
-   "company_hi_slug": "kering-eyewear-apac-ltd",
-   "title": "Kering Eyewear Business Analysis Specialist",
-   "location": "Hong Kong",
-   "skills": "Analyze sales activiti, Prepare monthly sales ",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-09-29T05:33:32.753Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/563705892568797",
-   "category": "finance",
-   "tier": "Entry-level"
-  },
-  {
    "salary_display": "HK$15k–27k/mo*",
    "id": "c5be51bb3d6a572b7591428d2916c148",
    "source": "Workopia",
@@ -2863,23 +2812,6 @@
    "tier": "Entry-level"
   },
   {
-   "salary_display": "HK$17k–25k/mo*",
-   "id": "6ad475d022824389b870871c793de4b6",
-   "source": "Workopia",
-   "company_name": "Lululemon",
-   "company_hi_slug": "lululemon",
-   "title": "Educator Part Time Sales / Citygate Outlet",
-   "location": "Hong Kong",
-   "skills": "world-class customer s, engaging and connectin",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-09-30T00:00:00.000Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/6ad475d022824389b870871c793de4b6",
-   "category": "sales",
-   "tier": "Entry-level"
-  },
-  {
    "salary_display": "HK$18k–26k/mo*",
    "id": "0ccd3972aa6b6227100eb58f2955d8a7",
    "source": "Workopia",
@@ -3165,23 +3097,6 @@
    "date_posted": "2026-10-07T00:00:00.000Z",
    "active": true,
    "url": "https://workopia.io/jobs/a0a3f25801a0c3ae9908177fdb8127b5",
-   "category": "admin",
-   "tier": "Entry-level"
-  },
-  {
-   "salary_display": "HK$18k–26k/mo*",
-   "id": "04b15f2e2c3f915dc2106ccecc8eefbe",
-   "source": "Workopia",
-   "company_name": "HSBC",
-   "company_hi_slug": "hsbc",
-   "title": "Executive Productivity And AI Associate",
-   "location": "Hong Kong",
-   "skills": "Executive support, AI-powered workflows",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-09-29T09:43:54.000Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/04b15f2e2c3f915dc2106ccecc8eefbe",
    "category": "admin",
    "tier": "Entry-level"
   }

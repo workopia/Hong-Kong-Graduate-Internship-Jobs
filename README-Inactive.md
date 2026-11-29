@@ -516,4 +516,9 @@
 <tr><td>Coach (Tapestry, Inc.)</td><td>Sales Associate</td><td>Hong Kong</td><td>2026-11-27</td></tr>
 <tr><td>Me2Works</td><td>Fund Accountant At 2wa.io</td><td>Hong Kong</td><td>2026-11-28</td></tr>
 <tr><td>jll.co.in</td><td>Administrative Assistant</td><td>Hong Kong</td><td>2026-11-28</td></tr>
+<tr><td>Morgan Stanley UK</td><td>Institutional Equity Division - Asia Quantitative & Derivative Strategies, Associate (hong Kong)</td><td>Hong Kong</td><td>2026-11-29</td></tr>
+<tr><td>SunLife</td><td>Analyst, Business Continuity Management, Asia</td><td>Hong Kong</td><td>2026-11-29</td></tr>
+<tr><td>KERING EYEWEAR APAC LTD</td><td>Kering Eyewear Business Analysis Specialist</td><td>Hong Kong</td><td>2026-11-29</td></tr>
+<tr><td>Lululemon</td><td>Educator Part Time Sales / Citygate Outlet</td><td>Hong Kong</td><td>2026-11-29</td></tr>
+<tr><td>HSBC</td><td>Executive Productivity And AI Associate</td><td>Hong Kong</td><td>2026-11-29</td></tr>
 </table>

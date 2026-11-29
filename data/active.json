@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-28",
- "count": 183,
+ "asOf": "2026-11-29",
+ "count": 178,
  "jobs": {
   "cefe6374f92b4d3ea40e2d46992da3a6": {
    "id": "cefe6374f92b4d3ea40e2d46992da3a6",
@@ -818,24 +818,6 @@
    "role": "Assistant Business Analyst",
    "location": "Hong Kong"
   },
-  "4385e96a080f87ad50fa724e33298387": {
-   "id": "4385e96a080f87ad50fa724e33298387",
-   "company": "Morgan Stanley UK",
-   "role": "Institutional Equity Division - Asia Quantitative & Derivative Strategies, Associate (hong Kong)",
-   "location": "Hong Kong"
-  },
-  "50ece19cebc5b552333db566b113ffae": {
-   "id": "50ece19cebc5b552333db566b113ffae",
-   "company": "SunLife",
-   "role": "Analyst, Business Continuity Management, Asia",
-   "location": "Hong Kong"
-  },
-  "563705892568797": {
-   "id": "563705892568797",
-   "company": "KERING EYEWEAR APAC LTD",
-   "role": "Kering Eyewear Business Analysis Specialist",
-   "location": "Hong Kong"
-  },
   "c5be51bb3d6a572b7591428d2916c148": {
    "id": "c5be51bb3d6a572b7591428d2916c148",
    "company": "Building Engines",
@@ -986,12 +968,6 @@
    "role": "Pomellato Sales Associate",
    "location": "Hong Kong"
   },
-  "6ad475d022824389b870871c793de4b6": {
-   "id": "6ad475d022824389b870871c793de4b6",
-   "company": "Lululemon",
-   "role": "Educator Part Time Sales / Citygate Outlet",
-   "location": "Hong Kong"
-  },
   "0ccd3972aa6b6227100eb58f2955d8a7": {
    "id": "0ccd3972aa6b6227100eb58f2955d8a7",
    "company": "Building Engines",
@@ -1092,12 +1068,6 @@
    "id": "a0a3f25801a0c3ae9908177fdb8127b5",
    "company": "TD SYNNEX",
    "role": "Receptionist /admin. Assistant",
-   "location": "Hong Kong"
-  },
-  "04b15f2e2c3f915dc2106ccecc8eefbe": {
-   "id": "04b15f2e2c3f915dc2106ccecc8eefbe",
-   "company": "HSBC",
-   "role": "Executive Productivity And AI Associate",
    "location": "Hong Kong"
   }
  }
