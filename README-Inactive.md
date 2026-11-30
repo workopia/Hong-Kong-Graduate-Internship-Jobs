@@ -521,4 +521,6 @@
 <tr><td>KERING EYEWEAR APAC LTD</td><td>Kering Eyewear Business Analysis Specialist</td><td>Hong Kong</td><td>2026-11-29</td></tr>
 <tr><td>Lululemon</td><td>Educator Part Time Sales / Citygate Outlet</td><td>Hong Kong</td><td>2026-11-29</td></tr>
 <tr><td>HSBC</td><td>Executive Productivity And AI Associate</td><td>Hong Kong</td><td>2026-11-29</td></tr>
+<tr><td>jobs.barclays</td><td>Investment Banking Financial Crime Officer</td><td>Hong Kong</td><td>2026-11-30</td></tr>
+<tr><td>PCCW-HKT DataCom Services Ltd</td><td>Assistant Business Analyst</td><td>Hong Kong</td><td>2026-11-30</td></tr>
 </table>

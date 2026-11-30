@@ -9,11 +9,11 @@
   "site_slug": "hong-kong",
   "lang": "en",
   "site_live": false,
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "window_days": 60,
   "total_site_jobs_str": "8.0M+",
   "country_live_total": 1008,
-  "generated_at": "2026-11-29T00:48:53.192Z"
+  "generated_at": "2026-11-30T00:53:06.547Z"
  },
  "categories": [
   {
@@ -2349,40 +2349,6 @@
    "date_posted": "2026-10-02T05:03:48.927Z",
    "active": true,
    "url": "https://workopia.io/jobs/112623a9202ff5f5a48847966d5ce6cb",
-   "category": "finance",
-   "tier": "Entry-level"
-  },
-  {
-   "salary_display": "HK$20k–32k/mo*",
-   "id": "3fca2462f839984b6bbd4dd7eb57a4ca",
-   "source": "Workopia",
-   "company_name": "jobs.barclays",
-   "company_hi_slug": "jobs-barclays",
-   "title": "Investment Banking Financial Crime Officer",
-   "location": "Hong Kong",
-   "skills": "financial crime risk a, governance and control",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-09-30T11:50:28.237Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/3fca2462f839984b6bbd4dd7eb57a4ca",
-   "category": "finance",
-   "tier": "Entry-level"
-  },
-  {
-   "salary_display": "HK$17k–19k/mo*",
-   "id": "d1b98aae40579436b4bcb4b2d5bfdd0e",
-   "source": "Workopia",
-   "company_name": "PCCW-HKT DataCom Services Ltd",
-   "company_hi_slug": "pccw-hkt-datacom-services-ltd",
-   "title": "Assistant Business Analyst",
-   "location": "Hong Kong",
-   "skills": "Proficient in business, Process automation ski",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-09-30T04:27:16.403Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/d1b98aae40579436b4bcb4b2d5bfdd0e",
    "category": "finance",
    "tier": "Entry-level"
   },

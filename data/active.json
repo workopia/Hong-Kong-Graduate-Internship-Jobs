@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-29",
- "count": 178,
+ "asOf": "2026-11-30",
+ "count": 176,
  "jobs": {
   "cefe6374f92b4d3ea40e2d46992da3a6": {
    "id": "cefe6374f92b4d3ea40e2d46992da3a6",
@@ -804,18 +804,6 @@
    "id": "112623a9202ff5f5a48847966d5ce6cb",
    "company": "CITIC CLSA",
    "role": "Associate, Commodities Quant, Commodities",
-   "location": "Hong Kong"
-  },
-  "3fca2462f839984b6bbd4dd7eb57a4ca": {
-   "id": "3fca2462f839984b6bbd4dd7eb57a4ca",
-   "company": "jobs.barclays",
-   "role": "Investment Banking Financial Crime Officer",
-   "location": "Hong Kong"
-  },
-  "d1b98aae40579436b4bcb4b2d5bfdd0e": {
-   "id": "d1b98aae40579436b4bcb4b2d5bfdd0e",
-   "company": "PCCW-HKT DataCom Services Ltd",
-   "role": "Assistant Business Analyst",
    "location": "Hong Kong"
   },
   "c5be51bb3d6a572b7591428d2916c148": {
