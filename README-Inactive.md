@@ -523,4 +523,10 @@
 <tr><td>HSBC</td><td>Executive Productivity And AI Associate</td><td>Hong Kong</td><td>2026-11-29</td></tr>
 <tr><td>jobs.barclays</td><td>Investment Banking Financial Crime Officer</td><td>Hong Kong</td><td>2026-11-30</td></tr>
 <tr><td>PCCW-HKT DataCom Services Ltd</td><td>Assistant Business Analyst</td><td>Hong Kong</td><td>2026-11-30</td></tr>
+<tr><td>BJAK</td><td>Applied Ai Engineer - Ai Finance Agent</td><td>Hong Kong</td><td>2026-12-01</td></tr>
+<tr><td>BJAK</td><td>Applied Ai Engineer</td><td>Hong Kong</td><td>2026-12-01</td></tr>
+<tr><td>Coach (Tapestry, Inc.)</td><td>Sales Associate</td><td>Hong Kong</td><td>2026-12-01</td></tr>
+<tr><td>H&M</td><td>Part Time Sales Advisor (harbour City)</td><td>Hong Kong</td><td>2026-12-01</td></tr>
+<tr><td>Kering</td><td>Qeelin Sales Associate</td><td>Hong Kong</td><td>2026-12-01</td></tr>
+<tr><td>Kering</td><td>Pomellato Sales Associate</td><td>Hong Kong</td><td>2026-12-01</td></tr>
 </table>
