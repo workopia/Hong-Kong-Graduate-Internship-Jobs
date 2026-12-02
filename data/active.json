@@ -1,7 +1,25 @@
 {
- "asOf": "2026-12-01",
- "count": 173,
+ "asOf": "2026-12-02",
+ "count": 169,
  "jobs": {
+  "0f904014f705d033b74faa0fd65ad0da": {
+   "id": "0f904014f705d033b74faa0fd65ad0da",
+   "company": "AIA Group",
+   "role": "Digital Platform, Intern",
+   "location": "Hong Kong"
+  },
+  "f280232fcd005fda99ec440bf9b62aa7": {
+   "id": "f280232fcd005fda99ec440bf9b62aa7",
+   "company": "Allianz Global Investors",
+   "role": "Intern, Equity Ap - Limited To 6 Months",
+   "location": "Hong Kong"
+  },
+  "3c9ea3d2f946a21553fdd363782cb4c0": {
+   "id": "3c9ea3d2f946a21553fdd363782cb4c0",
+   "company": "Allianz Technology SE",
+   "role": "Intern, Equity Ap - Limited To 6 Months",
+   "location": "Hong Kong"
+  },
   "cefe6374f92b4d3ea40e2d46992da3a6": {
    "id": "cefe6374f92b4d3ea40e2d46992da3a6",
    "company": "Richemont",
@@ -464,24 +482,6 @@
    "role": "Internship - Events (s&m)",
    "location": "Hong Kong"
   },
-  "73555388f14cafc13ebe25db4d4c147a": {
-   "id": "73555388f14cafc13ebe25db4d4c147a",
-   "company": "HSH Management Services Ltd",
-   "role": "Internship - F&b Attendant",
-   "location": "Hong Kong"
-  },
-  "ecfa08c33701422eec2e95e8ab201abb": {
-   "id": "ecfa08c33701422eec2e95e8ab201abb",
-   "company": "AIA",
-   "role": "Policy Owner Service, Intern",
-   "location": "Hong Kong"
-  },
-  "e8fffdb7476004344f0a5f00a35f6987": {
-   "id": "e8fffdb7476004344f0a5f00a35f6987",
-   "company": "Manulife Financial Inc",
-   "role": "Manulife Co-op 6-month Internship Program – Asia Regional Distribution Strategy, Insights And Transformation",
-   "location": "Hong Kong"
-  },
   "58dfaea8fb9c492cd725549c946a1c94": {
    "id": "58dfaea8fb9c492cd725549c946a1c94",
    "company": "Qube Research And Technology",
@@ -612,12 +612,6 @@
    "id": "05a9ae950ae43a2b5f9638111d522f03",
    "company": "John Hancock (Manulife)",
    "role": "Actuarial Internship Program 2027 (6.5 Months)",
-   "location": "Hong Kong"
-  },
-  "236451a09a96c9aa262ba5eaf9069013": {
-   "id": "236451a09a96c9aa262ba5eaf9069013",
-   "company": "Manulife",
-   "role": "Co-op Internship 2027: Business Intelligence (6 Months)",
    "location": "Hong Kong"
   },
   "69436ef2d7aa926f08ca8cb208352148": {
@@ -782,24 +776,6 @@
    "role": "Fund Accountant At Turoid",
    "location": "Central & Western District"
   },
-  "96b33f4db425aac8aeeefffde0945499": {
-   "id": "96b33f4db425aac8aeeefffde0945499",
-   "company": "Barclays Bank PLC",
-   "role": "Business Oversight Compliance Specialist (macro And Credit) - Avp",
-   "location": "Hong Kong"
-  },
-  "a90cfd011c47229fccc996d71ba7e697": {
-   "id": "a90cfd011c47229fccc996d71ba7e697",
-   "company": "Millennium Management",
-   "role": "Quantitative Researcher",
-   "location": "Hong Kong"
-  },
-  "112623a9202ff5f5a48847966d5ce6cb": {
-   "id": "112623a9202ff5f5a48847966d5ce6cb",
-   "company": "CITIC CLSA",
-   "role": "Associate, Commodities Quant, Commodities",
-   "location": "Hong Kong"
-  },
   "c5be51bb3d6a572b7591428d2916c148": {
    "id": "c5be51bb3d6a572b7591428d2916c148",
    "company": "Building Engines",
@@ -810,6 +786,12 @@
    "id": "90788dd293327bb56edd87c72f909946",
    "company": "PCCW-HKT DataCom Services Ltd",
    "role": "Service Engineer",
+   "location": "Hong Kong"
+  },
+  "55d26666b3cf97c22c6ea7f3f2783771": {
+   "id": "55d26666b3cf97c22c6ea7f3f2783771",
+   "company": "Boucheron",
+   "role": "Boucheron Sales Associate",
    "location": "Hong Kong"
   },
   "4357e0c2dd34565d5f625c652c4f3156": {
@@ -932,10 +914,10 @@
    "role": "Sales Associate",
    "location": "Hong Kong"
   },
-  "755688be9c53834eedc8fac0b0010fba": {
-   "id": "755688be9c53834eedc8fac0b0010fba",
-   "company": "Cotton On",
-   "role": "Full Time Retail - Cotton On Lee Theatre Plaza",
+  "5ae694548647934712ec965c0f6c2974": {
+   "id": "5ae694548647934712ec965c0f6c2974",
+   "company": "The University of Hong Kong",
+   "role": "Clerical Assistant",
    "location": "Hong Kong"
   },
   "1288116d006f10a4408504b9a6201ab1": {
@@ -960,12 +942,6 @@
    "id": "e720df9bb2180fe19629e6236c5dbf9e",
    "company": "S&P Capital IQ Pro",
    "role": "Administrative Assistant",
-   "location": "Hong Kong"
-  },
-  "1b710068bb8ae72f631ea2cd773821c9": {
-   "id": "1b710068bb8ae72f631ea2cd773821c9",
-   "company": "The University of Hong Kong",
-   "role": "Clerical Assistant",
    "location": "Hong Kong"
   },
   "f3a311215a327e3d3865b62a51e951be": {

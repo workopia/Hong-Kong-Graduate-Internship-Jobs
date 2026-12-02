@@ -529,4 +529,13 @@
 <tr><td>H&M</td><td>Part Time Sales Advisor (harbour City)</td><td>Hong Kong</td><td>2026-12-01</td></tr>
 <tr><td>Kering</td><td>Qeelin Sales Associate</td><td>Hong Kong</td><td>2026-12-01</td></tr>
 <tr><td>Kering</td><td>Pomellato Sales Associate</td><td>Hong Kong</td><td>2026-12-01</td></tr>
+<tr><td>HSH Management Services Ltd</td><td>Internship - F&b Attendant</td><td>Hong Kong</td><td>2026-12-02</td></tr>
+<tr><td>AIA</td><td>Policy Owner Service, Intern</td><td>Hong Kong</td><td>2026-12-02</td></tr>
+<tr><td>Manulife Financial Inc</td><td>Manulife Co-op 6-month Internship Program – Asia Regional Distribution Strategy, Insights And Transformation</td><td>Hong Kong</td><td>2026-12-02</td></tr>
+<tr><td>Manulife</td><td>Co-op Internship 2027: Business Intelligence (6 Months)</td><td>Hong Kong</td><td>2026-12-02</td></tr>
+<tr><td>Barclays Bank PLC</td><td>Business Oversight Compliance Specialist (macro And Credit) - Avp</td><td>Hong Kong</td><td>2026-12-02</td></tr>
+<tr><td>Millennium Management</td><td>Quantitative Researcher</td><td>Hong Kong</td><td>2026-12-02</td></tr>
+<tr><td>CITIC CLSA</td><td>Associate, Commodities Quant, Commodities</td><td>Hong Kong</td><td>2026-12-02</td></tr>
+<tr><td>Cotton On</td><td>Full Time Retail - Cotton On Lee Theatre Plaza</td><td>Hong Kong</td><td>2026-12-02</td></tr>
+<tr><td>The University of Hong Kong</td><td>Clerical Assistant</td><td>Hong Kong</td><td>2026-12-02</td></tr>
 </table>
