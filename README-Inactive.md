@@ -538,4 +538,7 @@
 <tr><td>CITIC CLSA</td><td>Associate, Commodities Quant, Commodities</td><td>Hong Kong</td><td>2026-12-02</td></tr>
 <tr><td>Cotton On</td><td>Full Time Retail - Cotton On Lee Theatre Plaza</td><td>Hong Kong</td><td>2026-12-02</td></tr>
 <tr><td>The University of Hong Kong</td><td>Clerical Assistant</td><td>Hong Kong</td><td>2026-12-02</td></tr>
+<tr><td>Siemens</td><td>Assistant Service Engineer (Full-time Internship)</td><td>Hong Kong</td><td>2026-12-03</td></tr>
+<tr><td>Cheng Hong Welfare Service Society</td><td>Corporate Communications Intern</td><td>Islandwide</td><td>2026-12-03</td></tr>
+<tr><td>HSH Management Services Ltd</td><td>Internship - Events (s&m)</td><td>Hong Kong</td><td>2026-12-03</td></tr>
 </table>
