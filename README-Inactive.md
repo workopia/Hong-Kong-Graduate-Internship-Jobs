@@ -541,4 +541,7 @@
 <tr><td>Siemens</td><td>Assistant Service Engineer (Full-time Internship)</td><td>Hong Kong</td><td>2026-12-03</td></tr>
 <tr><td>Cheng Hong Welfare Service Society</td><td>Corporate Communications Intern</td><td>Islandwide</td><td>2026-12-03</td></tr>
 <tr><td>HSH Management Services Ltd</td><td>Internship - Events (s&m)</td><td>Hong Kong</td><td>2026-12-03</td></tr>
+<tr><td>Richemont</td><td>Intern</td><td>Hong Kong</td><td>2026-12-04</td></tr>
+<tr><td>Google</td><td>Mba Intern, 2027</td><td>Hong Kong</td><td>2026-12-04</td></tr>
+<tr><td>Siemens</td><td>Assistant Digital Solutions Engineer (6-months internship)</td><td>Hong Kong</td><td>2026-12-04</td></tr>
 </table>

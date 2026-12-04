@@ -1,7 +1,25 @@
 {
- "asOf": "2026-12-03",
- "count": 171,
+ "asOf": "2026-12-04",
+ "count": 172,
  "jobs": {
+  "2721229f6e1ff9df4cb8b98f007292b6": {
+   "id": "2721229f6e1ff9df4cb8b98f007292b6",
+   "company": "Moody’s Corporation",
+   "role": "Compliance Intern",
+   "location": "With The Freedom To Exchange Ideas"
+  },
+  "d041d7f40efd43fe90bb8334152fe5d4": {
+   "id": "d041d7f40efd43fe90bb8334152fe5d4",
+   "company": "Google",
+   "role": "Mba Intern, 2027",
+   "location": "Hong Kong"
+  },
+  "c7c9d3f348e69f71ae97a6914a3d0347": {
+   "id": "c7c9d3f348e69f71ae97a6914a3d0347",
+   "company": "Richemont",
+   "role": "Intern",
+   "location": "Hong Kong"
+  },
   "d83f6a09fa2515afd875df5a0b934cb9": {
    "id": "d83f6a09fa2515afd875df5a0b934cb9",
    "company": "Huatai Securities (HK)",
@@ -68,12 +86,6 @@
    "role": "Internship",
    "location": "Hong Kong"
   },
-  "d9213933b95bb75aab9b1874113e9fbd": {
-   "id": "d9213933b95bb75aab9b1874113e9fbd",
-   "company": "Richemont",
-   "role": "Intern",
-   "location": "Hong Kong"
-  },
   "3a67935083cf1e082656ad8c87c3054f": {
    "id": "3a67935083cf1e082656ad8c87c3054f",
    "company": "Hong Kong Productivity Council",
@@ -108,12 +120,6 @@
    "id": "c4dcf49d017c6324afe48975b730261e",
    "company": "Marsh",
    "role": "Business Development Intern (6-month Internship)",
-   "location": "Hong Kong"
-  },
-  "d0402c5699123e81bfec870a71ad1513": {
-   "id": "d0402c5699123e81bfec870a71ad1513",
-   "company": "Google",
-   "role": "Mba Intern, 2027",
    "location": "Hong Kong"
   },
   "fce04ffad1e2481b571c27abc3b13794": {
@@ -474,12 +480,6 @@
    "id": "c5b417b35d1718a306826460d602cdbd",
    "company": "John Hancock",
    "role": "Co-op Internship 2027 – Asia Regional Distribution Strategy, Insights And Transformation (6 Months)",
-   "location": "Hong Kong"
-  },
-  "f7f017eea6d0d1d75e961360ecf82bac": {
-   "id": "f7f017eea6d0d1d75e961360ecf82bac",
-   "company": "Siemens",
-   "role": "Assistant Digital Solutions Engineer (6-months internship)",
    "location": "Hong Kong"
   },
   "58dfaea8fb9c492cd725549c946a1c94": {
@@ -924,6 +924,12 @@
    "id": "2082cb30a6ccef0edcdde62f8a052f3e",
    "company": "fi360 Inc",
    "role": "Sales Associate",
+   "location": "Hong Kong"
+  },
+  "c1ade2c9c8e75de29d79e7d7c162d5c2": {
+   "id": "c1ade2c9c8e75de29d79e7d7c162d5c2",
+   "company": "Cummins",
+   "role": "Administrative Associate - Level Ii - General Management",
    "location": "Hong Kong"
   },
   "5ae694548647934712ec965c0f6c2974": {
