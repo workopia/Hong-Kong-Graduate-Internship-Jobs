@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "count": 172,
  "jobs": {
   "2721229f6e1ff9df4cb8b98f007292b6": {
@@ -482,6 +482,12 @@
    "role": "Co-op Internship 2027 – Asia Regional Distribution Strategy, Insights And Transformation (6 Months)",
    "location": "Hong Kong"
   },
+  "1b1512a6b62d66f572512f63e5a60771": {
+   "id": "1b1512a6b62d66f572512f63e5a60771",
+   "company": "The University of Hong Kong",
+   "role": "Part-time It Officer (holding The Functional Title Of Software Engineer) In The Faculty Of Education",
+   "location": "Hong Kong"
+  },
   "58dfaea8fb9c492cd725549c946a1c94": {
    "id": "58dfaea8fb9c492cd725549c946a1c94",
    "company": "Qube Research And Technology",
@@ -528,6 +534,12 @@
    "id": "897b1f9df4aa79c0e970d319b8ddd12c",
    "company": "Infineon",
    "role": "Internship - Ai Engineer",
+   "location": "Hong Kong"
+  },
+  "c16424ff0ba8b40982ae55559e9c9c7b": {
+   "id": "c16424ff0ba8b40982ae55559e9c9c7b",
+   "company": "Millennium Management",
+   "role": "Ai Engineer",
    "location": "Hong Kong"
   },
   "2b4ba00fea609af754adca1f249cb76d": {
@@ -584,16 +596,22 @@
    "role": "Junior Data Scientist",
    "location": "Hong Kong"
   },
+  "e9d3186352bdfb454cd3a6c8119f8c2f": {
+   "id": "e9d3186352bdfb454cd3a6c8119f8c2f",
+   "company": "AIA Group",
+   "role": "Actuarial Intern",
+   "location": "Hong Kong"
+  },
+  "82d8b4e47e3c35ac39e868e9c1d661ae": {
+   "id": "82d8b4e47e3c35ac39e868e9c1d661ae",
+   "company": "rga",
+   "role": "Actuarial Intern (jul - Dec 2027)",
+   "location": "Hong Kong"
+  },
   "c475e42ec529e43409e0085622c69e3e": {
    "id": "c475e42ec529e43409e0085622c69e3e",
    "company": "Prudential Singapore",
    "role": "Actuarial Internship (july - December 2027)",
-   "location": "Hong Kong"
-  },
-  "63465d754931fabac70ec37f2810c03b": {
-   "id": "63465d754931fabac70ec37f2810c03b",
-   "company": "AIA Group",
-   "role": "Actuarial Intern",
    "location": "Hong Kong"
   },
   "65425865625c97293199938074f3dae1": {
@@ -770,18 +788,6 @@
    "role": "Income Auditor At Shangri-la Group",
    "location": "Hong Kong"
   },
-  "e2d78fc75e42c007bf300af0081f553b": {
-   "id": "e2d78fc75e42c007bf300af0081f553b",
-   "company": "Crypto",
-   "role": "Systematic Trader",
-   "location": "Hong Kong"
-  },
-  "e8ddf62f5a67df361a6124d2c9b46d3c": {
-   "id": "e8ddf62f5a67df361a6124d2c9b46d3c",
-   "company": "Me2Works",
-   "role": "Fund Accountant At Turoid",
-   "location": "Central & Western District"
-  },
   "302f47093b7cffe1c4b60c0c680eabff": {
    "id": "302f47093b7cffe1c4b60c0c680eabff",
    "company": "JL",
@@ -918,12 +924,6 @@
    "id": "f9366ab52f4445375a8ebc4497e84e97",
    "company": "QEELIN LTD",
    "role": "Qeelin Sales Associate",
-   "location": "Hong Kong"
-  },
-  "2082cb30a6ccef0edcdde62f8a052f3e": {
-   "id": "2082cb30a6ccef0edcdde62f8a052f3e",
-   "company": "fi360 Inc",
-   "role": "Sales Associate",
    "location": "Hong Kong"
   },
   "c1ade2c9c8e75de29d79e7d7c162d5c2": {

@@ -544,4 +544,8 @@
 <tr><td>Richemont</td><td>Intern</td><td>Hong Kong</td><td>2026-12-04</td></tr>
 <tr><td>Google</td><td>Mba Intern, 2027</td><td>Hong Kong</td><td>2026-12-04</td></tr>
 <tr><td>Siemens</td><td>Assistant Digital Solutions Engineer (6-months internship)</td><td>Hong Kong</td><td>2026-12-04</td></tr>
+<tr><td>AIA Group</td><td>Actuarial Intern</td><td>Hong Kong</td><td>2026-12-05</td></tr>
+<tr><td>Crypto</td><td>Systematic Trader</td><td>Hong Kong</td><td>2026-12-05</td></tr>
+<tr><td>Me2Works</td><td>Fund Accountant At Turoid</td><td>Central & Western District</td><td>2026-12-05</td></tr>
+<tr><td>fi360 Inc</td><td>Sales Associate</td><td>Hong Kong</td><td>2026-12-05</td></tr>
 </table>
