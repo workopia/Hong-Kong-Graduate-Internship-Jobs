@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-05",
- "count": 172,
+ "asOf": "2026-12-06",
+ "count": 166,
  "jobs": {
   "2721229f6e1ff9df4cb8b98f007292b6": {
    "id": "2721229f6e1ff9df4cb8b98f007292b6",
@@ -470,16 +470,16 @@
    "role": "Co-op Internship 2027 - Distribution Strategy Office (6 Months)",
    "location": "Hong Kong"
   },
-  "4f34da82f835e935d93f93f4c6f28662": {
-   "id": "4f34da82f835e935d93f93f4c6f28662",
-   "company": "John Hancock",
-   "role": "Co-op Internship 2027 - Distribution & Business Support (6 Months)",
-   "location": "Hong Kong"
+  "370314867e7c95570bc609ffb45e6e13": {
+   "id": "370314867e7c95570bc609ffb45e6e13",
+   "company": "Rolls-Royce",
+   "role": "null",
+   "location": "Field Services / / China / / Hong Kong /"
   },
-  "c5b417b35d1718a306826460d602cdbd": {
-   "id": "c5b417b35d1718a306826460d602cdbd",
-   "company": "John Hancock",
-   "role": "Co-op Internship 2027 – Asia Regional Distribution Strategy, Insights And Transformation (6 Months)",
+  "43b27c69cb62aac153927020aacc649a": {
+   "id": "43b27c69cb62aac153927020aacc649a",
+   "company": "Hyatt Centric",
+   "role": "Human Resources Intern - Corporate Office",
    "location": "Hong Kong"
   },
   "1b1512a6b62d66f572512f63e5a60771": {
@@ -782,12 +782,6 @@
    "role": "Assistant Business Analyst (1-year Contract)",
    "location": "Hong Kong"
   },
-  "c7cdab971f382ddf88aeed1b182958de": {
-   "id": "c7cdab971f382ddf88aeed1b182958de",
-   "company": "Shangri-la Group",
-   "role": "Income Auditor At Shangri-la Group",
-   "location": "Hong Kong"
-  },
   "302f47093b7cffe1c4b60c0c680eabff": {
    "id": "302f47093b7cffe1c4b60c0c680eabff",
    "company": "JL",
@@ -902,30 +896,6 @@
    "role": "Sales Associate",
    "location": "Hong Kong"
   },
-  "4a3ba66d94eebcc6957859b1d827d629": {
-   "id": "4a3ba66d94eebcc6957859b1d827d629",
-   "company": "Lululemon",
-   "role": "Educator (sales Associate) / Festival Walk",
-   "location": "Hong Kong"
-  },
-  "d248d4acff4d5631c300728324aa230f": {
-   "id": "d248d4acff4d5631c300728324aa230f",
-   "company": "Lululemon",
-   "role": "Citygate Outlet / Ft Educator (sales)",
-   "location": "Hong Kong"
-  },
-  "90673c5487f2663f873f171b6067af00": {
-   "id": "90673c5487f2663f873f171b6067af00",
-   "company": "Lululemon",
-   "role": "Citygate Outlet / Pt Educator (sales)",
-   "location": "Hong Kong"
-  },
-  "f9366ab52f4445375a8ebc4497e84e97": {
-   "id": "f9366ab52f4445375a8ebc4497e84e97",
-   "company": "QEELIN LTD",
-   "role": "Qeelin Sales Associate",
-   "location": "Hong Kong"
-  },
   "c1ade2c9c8e75de29d79e7d7c162d5c2": {
    "id": "c1ade2c9c8e75de29d79e7d7c162d5c2",
    "company": "Cummins",
@@ -1026,12 +996,6 @@
    "id": "031ac4cba9d07f61e9b595ff8896ff60",
    "company": "Amazon",
    "role": "AI Innovation Specialist, Business Development Team",
-   "location": "Hong Kong"
-  },
-  "a0a3f25801a0c3ae9908177fdb8127b5": {
-   "id": "a0a3f25801a0c3ae9908177fdb8127b5",
-   "company": "TD SYNNEX",
-   "role": "Receptionist /admin. Assistant",
    "location": "Hong Kong"
   }
  }

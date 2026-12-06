@@ -548,4 +548,12 @@
 <tr><td>Crypto</td><td>Systematic Trader</td><td>Hong Kong</td><td>2026-12-05</td></tr>
 <tr><td>Me2Works</td><td>Fund Accountant At Turoid</td><td>Central & Western District</td><td>2026-12-05</td></tr>
 <tr><td>fi360 Inc</td><td>Sales Associate</td><td>Hong Kong</td><td>2026-12-05</td></tr>
+<tr><td>John Hancock</td><td>Co-op Internship 2027 - Distribution & Business Support (6 Months)</td><td>Hong Kong</td><td>2026-12-06</td></tr>
+<tr><td>John Hancock</td><td>Co-op Internship 2027 – Asia Regional Distribution Strategy, Insights And Transformation (6 Months)</td><td>Hong Kong</td><td>2026-12-06</td></tr>
+<tr><td>Shangri-la Group</td><td>Income Auditor At Shangri-la Group</td><td>Hong Kong</td><td>2026-12-06</td></tr>
+<tr><td>Lululemon</td><td>Educator (sales Associate) / Festival Walk</td><td>Hong Kong</td><td>2026-12-06</td></tr>
+<tr><td>Lululemon</td><td>Citygate Outlet / Ft Educator (sales)</td><td>Hong Kong</td><td>2026-12-06</td></tr>
+<tr><td>Lululemon</td><td>Citygate Outlet / Pt Educator (sales)</td><td>Hong Kong</td><td>2026-12-06</td></tr>
+<tr><td>QEELIN LTD</td><td>Qeelin Sales Associate</td><td>Hong Kong</td><td>2026-12-06</td></tr>
+<tr><td>TD SYNNEX</td><td>Receptionist /admin. Assistant</td><td>Hong Kong</td><td>2026-12-06</td></tr>
 </table>
