@@ -556,4 +556,6 @@
 <tr><td>Lululemon</td><td>Citygate Outlet / Pt Educator (sales)</td><td>Hong Kong</td><td>2026-12-06</td></tr>
 <tr><td>QEELIN LTD</td><td>Qeelin Sales Associate</td><td>Hong Kong</td><td>2026-12-06</td></tr>
 <tr><td>TD SYNNEX</td><td>Receptionist /admin. Assistant</td><td>Hong Kong</td><td>2026-12-06</td></tr>
+<tr><td>John Hancock</td><td>Co-op Internship 2027 - Distribution Strategy Office (6 Months)</td><td>Hong Kong</td><td>2026-12-07</td></tr>
+<tr><td>AXA</td><td>Assistant Business Analyst (1-year Contract)</td><td>Hong Kong</td><td>2026-12-07</td></tr>
 </table>

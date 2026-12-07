@@ -9,11 +9,11 @@
   "site_slug": "hong-kong",
   "lang": "en",
   "site_live": false,
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "window_days": 60,
   "total_site_jobs_str": "8.0M+",
-  "country_live_total": 1011,
-  "generated_at": "2026-12-06T00:56:48.109Z"
+  "country_live_total": 1012,
+  "generated_at": "2026-12-07T00:11:12.075Z"
  },
  "categories": [
   {
@@ -1385,23 +1385,6 @@
   },
   {
    "salary_display": null,
-   "id": "54618dc8295b0eaf4201abb1b0e7301c",
-   "source": "Workopia",
-   "company_name": "John Hancock",
-   "company_hi_slug": "john-hancock",
-   "title": "Co-op Internship 2027 - Distribution Strategy Office (6 Months)",
-   "location": "Hong Kong",
-   "skills": "Full-time commitment, Microsoft PowerPoint",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-10-07T11:28:48.019Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/54618dc8295b0eaf4201abb1b0e7301c",
-   "category": "grad",
-   "tier": "Intern"
-  },
-  {
-   "salary_display": null,
    "id": "370314867e7c95570bc609ffb45e6e13",
    "source": "Workopia",
    "company_name": "Rolls-Royce",
@@ -1756,6 +1739,23 @@
    "url": "https://workopia.io/jobs/79aeb1c20adc07ba7c56df04b0ab4f60",
    "category": "data",
    "tier": "Entry-level"
+  },
+  {
+   "salary_display": null,
+   "id": "a02a6e7e18b425d1b0bd9418d0e742d8",
+   "source": "Workopia",
+   "company_name": "Reinsurance Group of America",
+   "company_hi_slug": "reinsurance-group-of-america",
+   "title": "Actuarial Intern (jul - Dec 2027)",
+   "location": "Hong Kong",
+   "skills": "Actuarial modeling, Pricing analysis",
+   "sponsorship": false,
+   "hot": false,
+   "date_posted": "2026-12-05T00:00:00.000Z",
+   "active": true,
+   "url": "https://workopia.io/jobs/a02a6e7e18b425d1b0bd9418d0e742d8",
+   "category": "finance",
+   "tier": "Intern"
   },
   {
    "salary_display": null,
@@ -2264,23 +2264,6 @@
    "date_posted": "2026-10-08T08:28:53.000Z",
    "active": true,
    "url": "https://workopia.io/jobs/f05cab39981fa18960294abb5dc401f9",
-   "category": "finance",
-   "tier": "Entry-level"
-  },
-  {
-   "salary_display": "HK$20k–32k/mo*",
-   "id": "22949b71668f54b7b18ff9c01de6e190",
-   "source": "Workopia",
-   "company_name": "AXA",
-   "company_hi_slug": "axa",
-   "title": "Assistant Business Analyst (1-year Contract)",
-   "location": "Hong Kong",
-   "skills": "System testing, User Acceptance Testin",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-10-07T02:09:00.000Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/22949b71668f54b7b18ff9c01de6e190",
    "category": "finance",
    "tier": "Entry-level"
   },

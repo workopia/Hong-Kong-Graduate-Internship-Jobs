@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-06",
- "count": 166,
+ "asOf": "2026-12-07",
+ "count": 165,
  "jobs": {
   "2721229f6e1ff9df4cb8b98f007292b6": {
    "id": "2721229f6e1ff9df4cb8b98f007292b6",
@@ -464,12 +464,6 @@
    "role": "Intern Performance Management Global Logistics, Digital Process Management & Solutions",
    "location": "Hong Kong"
   },
-  "54618dc8295b0eaf4201abb1b0e7301c": {
-   "id": "54618dc8295b0eaf4201abb1b0e7301c",
-   "company": "John Hancock",
-   "role": "Co-op Internship 2027 - Distribution Strategy Office (6 Months)",
-   "location": "Hong Kong"
-  },
   "370314867e7c95570bc609ffb45e6e13": {
    "id": "370314867e7c95570bc609ffb45e6e13",
    "company": "Rolls-Royce",
@@ -594,6 +588,12 @@
    "id": "79aeb1c20adc07ba7c56df04b0ab4f60",
    "company": "LRQA",
    "role": "Junior Data Scientist",
+   "location": "Hong Kong"
+  },
+  "a02a6e7e18b425d1b0bd9418d0e742d8": {
+   "id": "a02a6e7e18b425d1b0bd9418d0e742d8",
+   "company": "Reinsurance Group of America",
+   "role": "Actuarial Intern (jul - Dec 2027)",
    "location": "Hong Kong"
   },
   "e9d3186352bdfb454cd3a6c8119f8c2f": {
@@ -774,12 +774,6 @@
    "id": "f05cab39981fa18960294abb5dc401f9",
    "company": "Bank Of China (hong Kong) Limited",
    "role": "Operation Officer (customer Due Diligence Division) At Bank Of China (hong Kong) Limited",
-   "location": "Hong Kong"
-  },
-  "22949b71668f54b7b18ff9c01de6e190": {
-   "id": "22949b71668f54b7b18ff9c01de6e190",
-   "company": "AXA",
-   "role": "Assistant Business Analyst (1-year Contract)",
    "location": "Hong Kong"
   },
   "302f47093b7cffe1c4b60c0c680eabff": {
