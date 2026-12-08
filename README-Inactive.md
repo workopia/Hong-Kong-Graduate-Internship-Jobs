@@ -558,4 +558,12 @@
 <tr><td>TD SYNNEX</td><td>Receptionist /admin. Assistant</td><td>Hong Kong</td><td>2026-12-06</td></tr>
 <tr><td>John Hancock</td><td>Co-op Internship 2027 - Distribution Strategy Office (6 Months)</td><td>Hong Kong</td><td>2026-12-07</td></tr>
 <tr><td>AXA</td><td>Assistant Business Analyst (1-year Contract)</td><td>Hong Kong</td><td>2026-12-07</td></tr>
+<tr><td>Nexxt Inc</td><td>Summer 2027 / Content Operations Intern</td><td>Hong Kong</td><td>2026-12-08</td></tr>
+<tr><td>Nexxt Inc</td><td>Summer 2027 / Game Researcher Intern</td><td>Hong Kong</td><td>2026-12-08</td></tr>
+<tr><td>Wellington Management</td><td>2027 Apac Legal Off Cycle Internship - 6 Months</td><td>Central Hong Kong</td><td>2026-12-08</td></tr>
+<tr><td>adidas AG</td><td>Intern Performance Management Global Logistics, Digital Process Management & Solutions</td><td>Hong Kong</td><td>2026-12-08</td></tr>
+<tr><td>Nex</td><td>Game Engineer</td><td>Hong Kong</td><td>2026-12-08</td></tr>
+<tr><td>LRQA</td><td>Junior Data Scientist</td><td>Hong Kong</td><td>2026-12-08</td></tr>
+<tr><td>Bank Of China (hong Kong) Limited</td><td>Operation Officer (customer Due Diligence Division) At Bank Of China (hong Kong) Limited</td><td>Hong Kong</td><td>2026-12-08</td></tr>
+<tr><td>Amazon</td><td>AI Innovation Specialist, Business Development Team</td><td>Hong Kong</td><td>2026-12-08</td></tr>
 </table>

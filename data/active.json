@@ -1,7 +1,13 @@
 {
- "asOf": "2026-12-07",
- "count": 165,
+ "asOf": "2026-12-08",
+ "count": 158,
  "jobs": {
+  "2297874646c478126017f65eca9824d5": {
+   "id": "2297874646c478126017f65eca9824d5",
+   "company": "DFI Retail Group",
+   "role": "Esg Reporting Intern",
+   "location": "Quarry Bay +1"
+  },
   "2721229f6e1ff9df4cb8b98f007292b6": {
    "id": "2721229f6e1ff9df4cb8b98f007292b6",
    "company": "Moody’s Corporation",
@@ -440,30 +446,6 @@
    "role": "Syndicate & Portfolio Management Intern Hong Kong 2027",
    "location": "Hong Kong"
   },
-  "7e1665a6cdbc68d0349e9b0fbe25049f": {
-   "id": "7e1665a6cdbc68d0349e9b0fbe25049f",
-   "company": "Nexxt Inc",
-   "role": "Summer 2027 / Content Operations Intern",
-   "location": "Hong Kong"
-  },
-  "dad0026efef6573e1451665ca7d76cd8": {
-   "id": "dad0026efef6573e1451665ca7d76cd8",
-   "company": "Nexxt Inc",
-   "role": "Summer 2027 / Game Researcher Intern",
-   "location": "Hong Kong"
-  },
-  "35e1df5fbc822c6ca41e03758db2c147": {
-   "id": "35e1df5fbc822c6ca41e03758db2c147",
-   "company": "Wellington Management",
-   "role": "2027 Apac Legal Off Cycle Internship - 6 Months",
-   "location": "Central Hong Kong"
-  },
-  "7baa6b2a499a75cf11a6d9a540f082bd": {
-   "id": "7baa6b2a499a75cf11a6d9a540f082bd",
-   "company": "adidas AG",
-   "role": "Intern Performance Management Global Logistics, Digital Process Management & Solutions",
-   "location": "Hong Kong"
-  },
   "370314867e7c95570bc609ffb45e6e13": {
    "id": "370314867e7c95570bc609ffb45e6e13",
    "company": "Rolls-Royce",
@@ -504,12 +486,6 @@
    "id": "ac8f332f313d7d7fb49701905bcd4971",
    "company": "Me2Works",
    "role": "Software Engineer At Huawei Hong Kong Research Center(hkrc)",
-   "location": "Hong Kong"
-  },
-  "5b2d20496c6a34f1052b4bc6f72540e2": {
-   "id": "5b2d20496c6a34f1052b4bc6f72540e2",
-   "company": "Nex",
-   "role": "Game Engineer",
    "location": "Hong Kong"
   },
   "5daf1550dd1704eef0a0b2733fe44cc8": {
@@ -582,12 +558,6 @@
    "id": "0200922e9700ca5cca202466df49c015",
    "company": "Me2Works",
    "role": "Ai Acceleration Algorithm Engineer At Huawei Hong Kong Research Center(hkrc)",
-   "location": "Hong Kong"
-  },
-  "79aeb1c20adc07ba7c56df04b0ab4f60": {
-   "id": "79aeb1c20adc07ba7c56df04b0ab4f60",
-   "company": "LRQA",
-   "role": "Junior Data Scientist",
    "location": "Hong Kong"
   },
   "a02a6e7e18b425d1b0bd9418d0e742d8": {
@@ -768,12 +738,6 @@
    "id": "6545d143e6d7efea6ca0e41667762609",
    "company": "PCCW-HKT DataCom Services Ltd",
    "role": "Business Analyst, Member Engagement",
-   "location": "Hong Kong"
-  },
-  "f05cab39981fa18960294abb5dc401f9": {
-   "id": "f05cab39981fa18960294abb5dc401f9",
-   "company": "Bank Of China (hong Kong) Limited",
-   "role": "Operation Officer (customer Due Diligence Division) At Bank Of China (hong Kong) Limited",
    "location": "Hong Kong"
   },
   "302f47093b7cffe1c4b60c0c680eabff": {
@@ -984,12 +948,6 @@
    "id": "c66165c4c843d7d25ffe3b4fa562d3ea",
    "company": "UBS",
    "role": "Ib Team Assistant",
-   "location": "Hong Kong"
-  },
-  "031ac4cba9d07f61e9b595ff8896ff60": {
-   "id": "031ac4cba9d07f61e9b595ff8896ff60",
-   "company": "Amazon",
-   "role": "AI Innovation Specialist, Business Development Team",
    "location": "Hong Kong"
   }
  }
