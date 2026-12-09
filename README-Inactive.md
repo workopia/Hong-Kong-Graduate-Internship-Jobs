@@ -566,4 +566,6 @@
 <tr><td>LRQA</td><td>Junior Data Scientist</td><td>Hong Kong</td><td>2026-12-08</td></tr>
 <tr><td>Bank Of China (hong Kong) Limited</td><td>Operation Officer (customer Due Diligence Division) At Bank Of China (hong Kong) Limited</td><td>Hong Kong</td><td>2026-12-08</td></tr>
 <tr><td>Amazon</td><td>AI Innovation Specialist, Business Development Team</td><td>Hong Kong</td><td>2026-12-08</td></tr>
+<tr><td>Hong Kong Productivity Council</td><td>Intern, Enterprise Resource Planning (erp)</td><td>Hong Kong</td><td>2026-12-09</td></tr>
+<tr><td>Me2Works</td><td>Ai Acceleration Algorithm Engineer At Huawei Hong Kong Research Center(hkrc)</td><td>Hong Kong</td><td>2026-12-09</td></tr>
 </table>

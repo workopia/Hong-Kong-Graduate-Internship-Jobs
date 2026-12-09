@@ -9,11 +9,11 @@
   "site_slug": "hong-kong",
   "lang": "en",
   "site_live": false,
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "window_days": 60,
   "total_site_jobs_str": "8.0M+",
-  "country_live_total": 1008,
-  "generated_at": "2026-12-08T00:06:01.390Z"
+  "country_live_total": 1003,
+  "generated_at": "2026-12-09T00:11:10.156Z"
  },
  "categories": [
   {
@@ -74,6 +74,23 @@
   }
  ],
  "listings": [
+  {
+   "salary_display": null,
+   "id": "4c9157409bbf6d8a75332e926c60e083",
+   "source": "Workopia",
+   "company_name": "Hong Kong Productivity Council",
+   "company_hi_slug": "hong-kong-productivity-council",
+   "title": "Intern, Enterprise Resource Planning (erp)",
+   "location": "Hk",
+   "skills": "AI development, ERP systems",
+   "sponsorship": false,
+   "hot": false,
+   "date_posted": "2026-12-07T22:59:59.978Z",
+   "active": true,
+   "url": "https://workopia.io/jobs/4c9157409bbf6d8a75332e926c60e083",
+   "category": "grad",
+   "tier": "Intern"
+  },
   {
    "salary_display": null,
    "id": "2297874646c478126017f65eca9824d5",
@@ -1096,23 +1113,6 @@
   },
   {
    "salary_display": null,
-   "id": "4a62ca8d093f23bcd3bce50c11058adf",
-   "source": "Workopia",
-   "company_name": "Hong Kong Productivity Council",
-   "company_hi_slug": "hong-kong-productivity-council",
-   "title": "Intern, Enterprise Resource Planning (erp)",
-   "location": "Hong Kong",
-   "skills": "ERP system development, AI-powered solutions",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-10-20T04:02:07.879Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/4a62ca8d093f23bcd3bce50c11058adf",
-   "category": "grad",
-   "tier": "Intern"
-  },
-  {
-   "salary_display": null,
    "id": "329ced1d25245bd6654f1b4a560ad192",
    "source": "Workopia",
    "company_name": "Hong Kong Productivity Council",
@@ -1635,23 +1635,6 @@
    "date_posted": "2026-10-20T04:02:07.879Z",
    "active": true,
    "url": "https://workopia.io/jobs/99268a0bcfa92babbc42c56f5cf1d90a",
-   "category": "data",
-   "tier": "Entry-level"
-  },
-  {
-   "salary_display": "HK$22k–38k/mo*",
-   "id": "0200922e9700ca5cca202466df49c015",
-   "source": "Workopia",
-   "company_name": "Me2Works",
-   "company_hi_slug": "me2works",
-   "title": "Ai Acceleration Algorithm Engineer At Huawei Hong Kong Research Center(hkrc)",
-   "location": "Hong Kong",
-   "skills": "inference optimization, quantization-aware tra",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-10-09T02:25:42.000Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/0200922e9700ca5cca202466df49c015",
    "category": "data",
    "tier": "Entry-level"
   },
@@ -2486,6 +2469,40 @@
    "active": true,
    "url": "https://workopia.io/jobs/9a689bcb0bebe18a1dc51ff88f61d56c",
    "category": "sales",
+   "tier": "Entry-level"
+  },
+  {
+   "salary_display": "HK$18k–26k/mo*",
+   "id": "64c368faed56e792f8fdb593883ea294",
+   "source": "Workopia",
+   "company_name": "CITIC CLSA",
+   "company_hi_slug": "citic-clsa",
+   "title": "Executive Assistant",
+   "location": "Hong Kong",
+   "skills": "calendar management, meeting coordination",
+   "sponsorship": false,
+   "hot": false,
+   "date_posted": "2026-12-08T16:12:37.652Z",
+   "active": true,
+   "url": "https://workopia.io/jobs/64c368faed56e792f8fdb593883ea294",
+   "category": "admin",
+   "tier": "Entry-level"
+  },
+  {
+   "salary_display": "HK$18k–26k/mo*",
+   "id": "95649911272d140e6891b8e822c192f7",
+   "source": "Workopia",
+   "company_name": "JL",
+   "company_hi_slug": "jl",
+   "title": "Facilities Assisatnt",
+   "location": "Hong Kong",
+   "skills": "Building security, Client support",
+   "sponsorship": false,
+   "hot": false,
+   "date_posted": "2026-12-08T10:48:53.611Z",
+   "active": true,
+   "url": "https://workopia.io/jobs/95649911272d140e6891b8e822c192f7",
+   "category": "admin",
    "tier": "Entry-level"
   },
   {
