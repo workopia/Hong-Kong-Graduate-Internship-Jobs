@@ -1,7 +1,25 @@
 {
- "asOf": "2026-12-09",
- "count": 159,
+ "asOf": "2026-12-10",
+ "count": 161,
  "jobs": {
+  "c1cd24948cba1cbd6863fc34c530076c": {
+   "id": "c1cd24948cba1cbd6863fc34c530076c",
+   "company": "Hong Kong Productivity Council",
+   "role": "Intern, Esg And Intelligent Solutions",
+   "location": "Hk"
+  },
+  "1f269825d8ff10aae1f13377e649cd01": {
+   "id": "1f269825d8ff10aae1f13377e649cd01",
+   "company": "Allianz SE",
+   "role": "Intern, Anti-financial Crime Compliance Ap - Limited To 8 Months",
+   "location": "Hong Kong"
+  },
+  "47620da37e484752ae8de7e9a54fb097": {
+   "id": "47620da37e484752ae8de7e9a54fb097",
+   "company": "Allianz Technology SE",
+   "role": "Intern, Anti-financial Crime Compliance Ap - Limited To 8 Months",
+   "location": "Hong Kong"
+  },
   "4c9157409bbf6d8a75332e926c60e083": {
    "id": "4c9157409bbf6d8a75332e926c60e083",
    "company": "Hong Kong Productivity Council",
@@ -440,12 +458,6 @@
    "role": "Intern, General Insurance (jan 2027 To Jun 2027)",
    "location": "Hong Kong"
   },
-  "c9c6c4f0929a501a9d1aa5653b88e2d0": {
-   "id": "c9c6c4f0929a501a9d1aa5653b88e2d0",
-   "company": "Standard Chartered Bank",
-   "role": "Syndicate & Portfolio Management Intern Hong Kong 2027",
-   "location": "Hong Kong"
-  },
   "370314867e7c95570bc609ffb45e6e13": {
    "id": "370314867e7c95570bc609ffb45e6e13",
    "company": "Rolls-Royce",
@@ -728,12 +740,6 @@
    "role": "Quantitative Strategist",
    "location": "Hong Kong"
   },
-  "6545d143e6d7efea6ca0e41667762609": {
-   "id": "6545d143e6d7efea6ca0e41667762609",
-   "company": "PCCW-HKT DataCom Services Ltd",
-   "role": "Business Analyst, Member Engagement",
-   "location": "Hong Kong"
-  },
   "302f47093b7cffe1c4b60c0c680eabff": {
    "id": "302f47093b7cffe1c4b60c0c680eabff",
    "company": "JL",
@@ -744,12 +750,6 @@
    "id": "c5be51bb3d6a572b7591428d2916c148",
    "company": "Building Engines",
    "role": "Technician",
-   "location": "Hong Kong"
-  },
-  "90788dd293327bb56edd87c72f909946": {
-   "id": "90788dd293327bb56edd87c72f909946",
-   "company": "PCCW-HKT DataCom Services Ltd",
-   "role": "Service Engineer",
    "location": "Hong Kong"
   },
   "55d26666b3cf97c22c6ea7f3f2783771": {
@@ -846,6 +846,18 @@
    "id": "9a689bcb0bebe18a1dc51ff88f61d56c",
    "company": "Coach",
    "role": "Sales Associate",
+   "location": "Hong Kong"
+  },
+  "bbc78943fe0e25bfed9975575e69b2b8": {
+   "id": "bbc78943fe0e25bfed9975575e69b2b8",
+   "company": "JL",
+   "role": "Customer Services Assistant",
+   "location": "Hong Kong"
+  },
+  "fe37f2881eb4d3a63f4e6723c20b26be": {
+   "id": "fe37f2881eb4d3a63f4e6723c20b26be",
+   "company": "Jones Lang Lasalle Ip Inc",
+   "role": "Customer Services Assistant",
    "location": "Hong Kong"
   },
   "64c368faed56e792f8fdb593883ea294": {
