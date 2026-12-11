@@ -571,4 +571,6 @@
 <tr><td>Standard Chartered Bank</td><td>Syndicate & Portfolio Management Intern Hong Kong 2027</td><td>Hong Kong</td><td>2026-12-10</td></tr>
 <tr><td>PCCW-HKT DataCom Services Ltd</td><td>Business Analyst, Member Engagement</td><td>Hong Kong</td><td>2026-12-10</td></tr>
 <tr><td>PCCW-HKT DataCom Services Ltd</td><td>Service Engineer</td><td>Hong Kong</td><td>2026-12-10</td></tr>
+<tr><td>Rolls-Royce</td><td>null</td><td>Field Services / / China / / Hong Kong /</td><td>2026-12-11</td></tr>
+<tr><td>Hyatt Centric</td><td>Human Resources Intern - Corporate Office</td><td>Hong Kong</td><td>2026-12-11</td></tr>
 </table>

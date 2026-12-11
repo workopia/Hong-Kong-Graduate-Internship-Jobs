@@ -1,12 +1,36 @@
 {
- "asOf": "2026-12-10",
- "count": 161,
+ "asOf": "2026-12-11",
+ "count": 165,
  "jobs": {
+  "8c7fef4a2f94f76cec8cf501eec4868f": {
+   "id": "8c7fef4a2f94f76cec8cf501eec4868f",
+   "company": "Richemont Australia Pty Ltd",
+   "role": "Intern",
+   "location": "Hong Kong"
+  },
+  "baf7d5463513e7be0906c97d2d68e4fa": {
+   "id": "baf7d5463513e7be0906c97d2d68e4fa",
+   "company": "AIA Group",
+   "role": "Product Pricing, Intern",
+   "location": "Hong Kong"
+  },
   "c1cd24948cba1cbd6863fc34c530076c": {
    "id": "c1cd24948cba1cbd6863fc34c530076c",
    "company": "Hong Kong Productivity Council",
    "role": "Intern, Esg And Intelligent Solutions",
    "location": "Hk"
+  },
+  "4fba0e961fed476e36f92c920e97e72d": {
+   "id": "4fba0e961fed476e36f92c920e97e72d",
+   "company": "Allianz SE",
+   "role": "Intern, Fixed Income - Limited To 6 Months",
+   "location": "Hong Kong"
+  },
+  "ef8a7b382afedde79a90c49322428b73": {
+   "id": "ef8a7b382afedde79a90c49322428b73",
+   "company": "Allianz Technology SE",
+   "role": "Intern, Fixed Income - Limited To 6 Months",
+   "location": "Hong Kong"
   },
   "1f269825d8ff10aae1f13377e649cd01": {
    "id": "1f269825d8ff10aae1f13377e649cd01",
@@ -458,16 +482,10 @@
    "role": "Intern, General Insurance (jan 2027 To Jun 2027)",
    "location": "Hong Kong"
   },
-  "370314867e7c95570bc609ffb45e6e13": {
-   "id": "370314867e7c95570bc609ffb45e6e13",
-   "company": "Rolls-Royce",
-   "role": "null",
-   "location": "Field Services / / China / / Hong Kong /"
-  },
-  "43b27c69cb62aac153927020aacc649a": {
-   "id": "43b27c69cb62aac153927020aacc649a",
-   "company": "Hyatt Centric",
-   "role": "Human Resources Intern - Corporate Office",
+  "b3f2fa12fdacb6d468be971466665f91": {
+   "id": "b3f2fa12fdacb6d468be971466665f91",
+   "company": "Bosch Group",
+   "role": "Internship For Software Engineer - Mobility Electronic Engineering (me/eta-hk) - (6 Months)",
    "location": "Hong Kong"
   },
   "1b1512a6b62d66f572512f63e5a60771": {
@@ -847,6 +865,12 @@
    "company": "Coach",
    "role": "Sales Associate",
    "location": "Hong Kong"
+  },
+  "1181dfd2962d123b12737a01bc46957d": {
+   "id": "1181dfd2962d123b12737a01bc46957d",
+   "company": "Hong Kong Jockey Club -THE-",
+   "role": "馬術事務助理 (鯉魚門公眾騎術學校) Equestrian Assistant (lei Yue Mun Public Riding School)",
+   "location": "Lei Yue Mun"
   },
   "bbc78943fe0e25bfed9975575e69b2b8": {
    "id": "bbc78943fe0e25bfed9975575e69b2b8",
