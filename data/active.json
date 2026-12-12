@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-11",
- "count": 165,
+ "asOf": "2026-12-12",
+ "count": 166,
  "jobs": {
   "8c7fef4a2f94f76cec8cf501eec4868f": {
    "id": "8c7fef4a2f94f76cec8cf501eec4868f",
@@ -476,11 +476,11 @@
    "role": "2026 Q4 大學生實習計劃 At Sun Life Hong Kong Limited",
    "location": "Hong Kong"
   },
-  "2aa93440af836d5f00fc208b84752004": {
-   "id": "2aa93440af836d5f00fc208b84752004",
-   "company": "Prudential Singapore",
-   "role": "Intern, General Insurance (jan 2027 To Jun 2027)",
-   "location": "Hong Kong"
+  "370314867e7c95570bc609ffb45e6e13": {
+   "id": "370314867e7c95570bc609ffb45e6e13",
+   "company": "Rolls-Royce",
+   "role": "null",
+   "location": "Field Services / / China / / Hong Kong /"
   },
   "b3f2fa12fdacb6d468be971466665f91": {
    "id": "b3f2fa12fdacb6d468be971466665f91",
@@ -752,12 +752,6 @@
    "role": "Business Support Analyst",
    "location": "Hong Kong"
   },
-  "9b4b51c83001fc1408197cc7c2f74f9b": {
-   "id": "9b4b51c83001fc1408197cc7c2f74f9b",
-   "company": "Qube Research And Technology",
-   "role": "Quantitative Strategist",
-   "location": "Hong Kong"
-  },
   "302f47093b7cffe1c4b60c0c680eabff": {
    "id": "302f47093b7cffe1c4b60c0c680eabff",
    "company": "JL",
@@ -864,6 +858,18 @@
    "id": "9a689bcb0bebe18a1dc51ff88f61d56c",
    "company": "Coach",
    "role": "Sales Associate",
+   "location": "Hong Kong"
+  },
+  "8fb8c9b54aa948d4dce8920a65dc4a23": {
+   "id": "8fb8c9b54aa948d4dce8920a65dc4a23",
+   "company": "Richemont Australia Pty Ltd",
+   "role": "Boutique Assistant",
+   "location": "Hong Kong"
+  },
+  "0f9fb2a63f0f21ba73eddec009f74cd2": {
+   "id": "0f9fb2a63f0f21ba73eddec009f74cd2",
+   "company": "Beacon Lighting",
+   "role": "Hr Administration Assistant",
    "location": "Hong Kong"
   },
   "1181dfd2962d123b12737a01bc46957d": {
