@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-12",
+ "asOf": "2026-12-13",
  "count": 166,
  "jobs": {
   "8c7fef4a2f94f76cec8cf501eec4868f": {
@@ -470,17 +470,17 @@
    "role": "Pharmacy Intern",
    "location": "Hong Kong"
   },
-  "ecdb972e101f7306dde58549f2f6ef38": {
-   "id": "ecdb972e101f7306dde58549f2f6ef38",
-   "company": "Sun Life Hong Kong Limited",
-   "role": "2026 Q4 大學生實習計劃 At Sun Life Hong Kong Limited",
-   "location": "Hong Kong"
-  },
   "370314867e7c95570bc609ffb45e6e13": {
    "id": "370314867e7c95570bc609ffb45e6e13",
    "company": "Rolls-Royce",
    "role": "null",
    "location": "Field Services / / China / / Hong Kong /"
+  },
+  "43b27c69cb62aac153927020aacc649a": {
+   "id": "43b27c69cb62aac153927020aacc649a",
+   "company": "Hyatt Centric",
+   "role": "Human Resources Intern - Corporate Office",
+   "location": "Hong Kong"
   },
   "b3f2fa12fdacb6d468be971466665f91": {
    "id": "b3f2fa12fdacb6d468be971466665f91",
@@ -764,6 +764,12 @@
    "role": "Technician",
    "location": "Hong Kong"
   },
+  "ca0ee64f1e7e8cf951ff86cf34fc2df8": {
+   "id": "ca0ee64f1e7e8cf951ff86cf34fc2df8",
+   "company": "Bottega Veneta",
+   "role": "Bottega Veneta Part Time Sales",
+   "location": "Hong Kong"
+  },
   "55d26666b3cf97c22c6ea7f3f2783771": {
    "id": "55d26666b3cf97c22c6ea7f3f2783771",
    "company": "Boucheron",
@@ -792,12 +798,6 @@
    "id": "4b099eb1729a3783de264fe6b2d065f9",
    "company": "COTTON ON Careers",
    "role": "Full Time Retail - Cotton On Lee Theatre Plaza",
-   "location": "Hong Kong"
-  },
-  "64aef7b95497b19f207722bcb3c818b4": {
-   "id": "64aef7b95497b19f207722bcb3c818b4",
-   "company": "Bottega Veneta",
-   "role": "Bottega Veneta Part Time Sales",
    "location": "Hong Kong"
   },
   "ec6ef76a9418a035a1cfe483f51d26be": {
