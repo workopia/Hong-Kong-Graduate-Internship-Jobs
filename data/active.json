@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-13",
- "count": 166,
+ "asOf": "2026-12-14",
+ "count": 164,
  "jobs": {
   "8c7fef4a2f94f76cec8cf501eec4868f": {
    "id": "8c7fef4a2f94f76cec8cf501eec4868f",
@@ -512,12 +512,6 @@
    "role": "Quantitative Developer (Singapore, Hong Kong)",
    "location": "Singapore +1"
   },
-  "ac8f332f313d7d7fb49701905bcd4971": {
-   "id": "ac8f332f313d7d7fb49701905bcd4971",
-   "company": "Me2Works",
-   "role": "Software Engineer At Huawei Hong Kong Research Center(hkrc)",
-   "location": "Hong Kong"
-  },
   "5daf1550dd1704eef0a0b2733fe44cc8": {
    "id": "5daf1550dd1704eef0a0b2733fe44cc8",
    "company": "Intact Financial",
@@ -990,12 +984,6 @@
    "id": "ebd0cef601dc7bc3780681b961ccb324",
    "company": "Work From Home With CiCi",
    "role": "Executive Assistant",
-   "location": "Hong Kong"
-  },
-  "c66165c4c843d7d25ffe3b4fa562d3ea": {
-   "id": "c66165c4c843d7d25ffe3b4fa562d3ea",
-   "company": "UBS",
-   "role": "Ib Team Assistant",
    "location": "Hong Kong"
   }
  }

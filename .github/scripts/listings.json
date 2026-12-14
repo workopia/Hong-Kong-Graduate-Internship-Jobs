@@ -9,11 +9,11 @@
   "site_slug": "hong-kong",
   "lang": "en",
   "site_live": false,
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "window_days": 60,
   "total_site_jobs_str": "8.0M+",
-  "country_live_total": 1007,
-  "generated_at": "2026-12-13T00:09:00.154Z"
+  "country_live_total": 1006,
+  "generated_at": "2026-12-14T00:07:05.862Z"
  },
  "categories": [
   {
@@ -1520,23 +1520,6 @@
    "tier": "Entry-level"
   },
   {
-   "salary_display": "HK$20k–32k/mo*",
-   "id": "ac8f332f313d7d7fb49701905bcd4971",
-   "source": "Workopia",
-   "company_name": "Me2Works",
-   "company_hi_slug": "me2works",
-   "title": "Software Engineer At Huawei Hong Kong Research Center(hkrc)",
-   "location": "Hong Kong",
-   "skills": "C/C++ programming, AI-assisted code gener",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-10-14T02:51:55.000Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/ac8f332f313d7d7fb49701905bcd4971",
-   "category": "tech",
-   "tier": "Entry-level"
-  },
-  {
    "salary_display": null,
    "id": "5daf1550dd1704eef0a0b2733fe44cc8",
    "source": "Workopia",
@@ -2876,23 +2859,6 @@
    "date_posted": "2026-10-15T11:42:02.862Z",
    "active": true,
    "url": "https://workopia.io/jobs/ebd0cef601dc7bc3780681b961ccb324",
-   "category": "admin",
-   "tier": "Entry-level"
-  },
-  {
-   "salary_display": "HK$18k–26k/mo*",
-   "id": "c66165c4c843d7d25ffe3b4fa562d3ea",
-   "source": "Workopia",
-   "company_name": "UBS",
-   "company_hi_slug": "ubs",
-   "title": "Ib Team Assistant",
-   "location": "Hong Kong",
-   "skills": "calendar management, client meetings coordi",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-10-14T13:00:00.000Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/c66165c4c843d7d25ffe3b4fa562d3ea",
    "category": "admin",
    "tier": "Entry-level"
   }

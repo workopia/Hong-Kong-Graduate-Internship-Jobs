@@ -577,4 +577,6 @@
 <tr><td>Qube Research And Technology</td><td>Quantitative Strategist</td><td>Hong Kong</td><td>2026-12-12</td></tr>
 <tr><td>Sun Life Hong Kong Limited</td><td>2026 Q4 大學生實習計劃 At Sun Life Hong Kong Limited</td><td>Hong Kong</td><td>2026-12-13</td></tr>
 <tr><td>Bottega Veneta</td><td>Bottega Veneta Part Time Sales</td><td>Hong Kong</td><td>2026-12-13</td></tr>
+<tr><td>Me2Works</td><td>Software Engineer At Huawei Hong Kong Research Center(hkrc)</td><td>Hong Kong</td><td>2026-12-14</td></tr>
+<tr><td>UBS</td><td>Ib Team Assistant</td><td>Hong Kong</td><td>2026-12-14</td></tr>
 </table>
