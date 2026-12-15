@@ -1,11 +1,17 @@
 {
- "asOf": "2026-12-14",
- "count": 164,
+ "asOf": "2026-12-15",
+ "count": 155,
  "jobs": {
-  "8c7fef4a2f94f76cec8cf501eec4868f": {
-   "id": "8c7fef4a2f94f76cec8cf501eec4868f",
+  "17780383289b62300e53febd14eef23d": {
+   "id": "17780383289b62300e53febd14eef23d",
    "company": "Richemont Australia Pty Ltd",
    "role": "Intern",
+   "location": "Hong Kong"
+  },
+  "490d4e3064657a9d31d3aa8138df2564": {
+   "id": "490d4e3064657a9d31d3aa8138df2564",
+   "company": "ERM",
+   "role": "Intern - Esg Advisory",
    "location": "Hong Kong"
   },
   "baf7d5463513e7be0906c97d2d68e4fa": {
@@ -452,24 +458,6 @@
    "role": "Intern, Financial Markets Hong Kong",
    "location": "Hong Kong"
   },
-  "5f05d4178e513e6a460026d492647f8a": {
-   "id": "5f05d4178e513e6a460026d492647f8a",
-   "company": "The Estée Lauder Companies Inc.",
-   "role": "Marketing Intern, Regional Brands (Jan-Jun 2027, 6 months internship)",
-   "location": "Hong Kong"
-  },
-  "e82c0aa5e03ae5a7f1141dcd838b8f33": {
-   "id": "e82c0aa5e03ae5a7f1141dcd838b8f33",
-   "company": "Zurich Insurance Company Ltd",
-   "role": "Intern (operational Excellence, Apac) (part-time)",
-   "location": "Hong Kong"
-  },
-  "cfdb7a44de1dae72f1c45cc361f85cfb": {
-   "id": "cfdb7a44de1dae72f1c45cc361f85cfb",
-   "company": "gssi.world",
-   "role": "Pharmacy Intern",
-   "location": "Hong Kong"
-  },
   "370314867e7c95570bc609ffb45e6e13": {
    "id": "370314867e7c95570bc609ffb45e6e13",
    "company": "Rolls-Royce",
@@ -728,26 +716,8 @@
    "role": "Actuarial Specialist",
    "location": "Hong Kong"
   },
-  "5a2cbf63781f6ad4cf974a7870031d77": {
-   "id": "5a2cbf63781f6ad4cf974a7870031d77",
-   "company": "JD",
-   "role": "Financial Accounting - Hk",
-   "location": "Hong Kong"
-  },
-  "bc60838b465c86de0c35f1fd34e103d0": {
-   "id": "bc60838b465c86de0c35f1fd34e103d0",
-   "company": "Work From Home With CiCi",
-   "role": "Vp, Equities Compliance Officer",
-   "location": "Hong Kong"
-  },
-  "9e8c258a5cb683b43c54a0968e99a775": {
-   "id": "9e8c258a5cb683b43c54a0968e99a775",
-   "company": "Jll Com Au",
-   "role": "Business Support Analyst",
-   "location": "Hong Kong"
-  },
-  "302f47093b7cffe1c4b60c0c680eabff": {
-   "id": "302f47093b7cffe1c4b60c0c680eabff",
+  "a94a338e2c0a720f6fd6875184c95430": {
+   "id": "a94a338e2c0a720f6fd6875184c95430",
    "company": "JL",
    "role": "Technician",
    "location": "Hong Kong"
@@ -846,12 +816,6 @@
    "id": "9abced9f72094aad85793c2c0db4d2de",
    "company": "Calvin Klein",
    "role": "Sales Associate (calvin Klein)",
-   "location": "Hong Kong"
-  },
-  "9a689bcb0bebe18a1dc51ff88f61d56c": {
-   "id": "9a689bcb0bebe18a1dc51ff88f61d56c",
-   "company": "Coach",
-   "role": "Sales Associate",
    "location": "Hong Kong"
   },
   "8fb8c9b54aa948d4dce8920a65dc4a23": {
@@ -966,24 +930,6 @@
    "id": "3cd799e9ca506f380a7641492ea1ce25",
    "company": "The University of Hong Kong",
    "role": "Fractional Clerk Ii (holding The Functional Title Of Executive Assistant) In The Joint Universities Computer Centre (jucc)",
-   "location": "Hong Kong"
-  },
-  "24e5f7dab3a18c619359886146336ae8": {
-   "id": "24e5f7dab3a18c619359886146336ae8",
-   "company": "Ernst & Young",
-   "role": "Tax - Global Compl & Reporting - Accounting Compl & Reporting - Tax Admin Assistant -hong Kong",
-   "location": "Hong Kong"
-  },
-  "27e745fdd67319b9ec67b5fad2580a34": {
-   "id": "27e745fdd67319b9ec67b5fad2580a34",
-   "company": "Me2Works",
-   "role": "行政助理 Administration Assistant (職位編號：aaii-agns) At 基督教香港信義會社會服務部",
-   "location": "Western District"
-  },
-  "ebd0cef601dc7bc3780681b961ccb324": {
-   "id": "ebd0cef601dc7bc3780681b961ccb324",
-   "company": "Work From Home With CiCi",
-   "role": "Executive Assistant",
    "location": "Hong Kong"
   }
  }

@@ -579,4 +579,16 @@
 <tr><td>Bottega Veneta</td><td>Bottega Veneta Part Time Sales</td><td>Hong Kong</td><td>2026-12-13</td></tr>
 <tr><td>Me2Works</td><td>Software Engineer At Huawei Hong Kong Research Center(hkrc)</td><td>Hong Kong</td><td>2026-12-14</td></tr>
 <tr><td>UBS</td><td>Ib Team Assistant</td><td>Hong Kong</td><td>2026-12-14</td></tr>
+<tr><td>Richemont Australia Pty Ltd</td><td>Intern</td><td>Hong Kong</td><td>2026-12-15</td></tr>
+<tr><td>The Estée Lauder Companies Inc.</td><td>Marketing Intern, Regional Brands (Jan-Jun 2027, 6 months internship)</td><td>Hong Kong</td><td>2026-12-15</td></tr>
+<tr><td>Zurich Insurance Company Ltd</td><td>Intern (operational Excellence, Apac) (part-time)</td><td>Hong Kong</td><td>2026-12-15</td></tr>
+<tr><td>gssi.world</td><td>Pharmacy Intern</td><td>Hong Kong</td><td>2026-12-15</td></tr>
+<tr><td>JD</td><td>Financial Accounting - Hk</td><td>Hong Kong</td><td>2026-12-15</td></tr>
+<tr><td>Work From Home With CiCi</td><td>Vp, Equities Compliance Officer</td><td>Hong Kong</td><td>2026-12-15</td></tr>
+<tr><td>Jll Com Au</td><td>Business Support Analyst</td><td>Hong Kong</td><td>2026-12-15</td></tr>
+<tr><td>JL</td><td>Technician</td><td>Hong Kong</td><td>2026-12-15</td></tr>
+<tr><td>Coach</td><td>Sales Associate</td><td>Hong Kong</td><td>2026-12-15</td></tr>
+<tr><td>Ernst & Young</td><td>Tax - Global Compl & Reporting - Accounting Compl & Reporting - Tax Admin Assistant -hong Kong</td><td>Hong Kong</td><td>2026-12-15</td></tr>
+<tr><td>Me2Works</td><td>行政助理 Administration Assistant (職位編號：aaii-agns) At 基督教香港信義會社會服務部</td><td>Western District</td><td>2026-12-15</td></tr>
+<tr><td>Work From Home With CiCi</td><td>Executive Assistant</td><td>Hong Kong</td><td>2026-12-15</td></tr>
 </table>
