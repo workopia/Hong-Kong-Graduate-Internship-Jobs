@@ -591,4 +591,9 @@
 <tr><td>Ernst & Young</td><td>Tax - Global Compl & Reporting - Accounting Compl & Reporting - Tax Admin Assistant -hong Kong</td><td>Hong Kong</td><td>2026-12-15</td></tr>
 <tr><td>Me2Works</td><td>行政助理 Administration Assistant (職位編號：aaii-agns) At 基督教香港信義會社會服務部</td><td>Western District</td><td>2026-12-15</td></tr>
 <tr><td>Work From Home With CiCi</td><td>Executive Assistant</td><td>Hong Kong</td><td>2026-12-15</td></tr>
+<tr><td>Richemont</td><td>Intern</td><td>Hong Kong</td><td>2026-12-16</td></tr>
+<tr><td>lactalisexperience</td><td>Stagiaire Supply Chain - Customer Service (h/f) - 6 Mois - Hong Kong</td><td>Hong Kong</td><td>2026-12-16</td></tr>
+<tr><td>Estée Lauder</td><td>Marketing Intern, Regional Brands (jan-jun 2027, 6 Months Internship)</td><td>Hong Kong</td><td>2026-12-16</td></tr>
+<tr><td>224</td><td>Intern, Financial Markets Hong Kong</td><td>Hong Kong</td><td>2026-12-16</td></tr>
+<tr><td>JL</td><td>Customer Services Assistant</td><td>Hong Kong</td><td>2026-12-16</td></tr>
 </table>

@@ -1,7 +1,25 @@
 {
- "asOf": "2026-12-15",
+ "asOf": "2026-12-16",
  "count": 155,
  "jobs": {
+  "f64df66b347f099e45597a9bae32a04a": {
+   "id": "f64df66b347f099e45597a9bae32a04a",
+   "company": "AIA Australia Limited",
+   "role": "Product Pricing, Intern",
+   "location": "Hong Kong"
+  },
+  "5b6220ed200e71b51d0b8077284fed84": {
+   "id": "5b6220ed200e71b51d0b8077284fed84",
+   "company": "Puma",
+   "role": "Intern Development Apparel",
+   "location": "Hong Kong"
+  },
+  "9c4598f9081e40429fe0238962b38f11": {
+   "id": "9c4598f9081e40429fe0238962b38f11",
+   "company": "Richemont",
+   "role": "Intern",
+   "location": "Hong Kong"
+  },
   "17780383289b62300e53febd14eef23d": {
    "id": "17780383289b62300e53febd14eef23d",
    "company": "Richemont Australia Pty Ltd",
@@ -72,12 +90,6 @@
    "id": "d041d7f40efd43fe90bb8334152fe5d4",
    "company": "Google",
    "role": "Mba Intern, 2027",
-   "location": "Hong Kong"
-  },
-  "c7c9d3f348e69f71ae97a6914a3d0347": {
-   "id": "c7c9d3f348e69f71ae97a6914a3d0347",
-   "company": "Richemont",
-   "role": "Intern",
    "location": "Hong Kong"
   },
   "d83f6a09fa2515afd875df5a0b934cb9": {
@@ -440,24 +452,6 @@
    "role": "Stagiaire Supply Chain - Customer Service (h/f) - 6 Mois - Hong Kong",
    "location": "Hong Kong"
   },
-  "8b7c3f4577e85613116b57f72d45e02b": {
-   "id": "8b7c3f4577e85613116b57f72d45e02b",
-   "company": "lactalisexperience",
-   "role": "Stagiaire Supply Chain - Customer Service (h/f) - 6 Mois - Hong Kong",
-   "location": "Hong Kong"
-  },
-  "73f6b77be95f03d1d95abc2e3978b649": {
-   "id": "73f6b77be95f03d1d95abc2e3978b649",
-   "company": "Estée Lauder",
-   "role": "Marketing Intern, Regional Brands (jan-jun 2027, 6 Months Internship)",
-   "location": "Hong Kong"
-  },
-  "59975ed50460d57c7a841cce0cbae9af": {
-   "id": "59975ed50460d57c7a841cce0cbae9af",
-   "company": "224",
-   "role": "Intern, Financial Markets Hong Kong",
-   "location": "Hong Kong"
-  },
   "370314867e7c95570bc609ffb45e6e13": {
    "id": "370314867e7c95570bc609ffb45e6e13",
    "company": "Rolls-Royce",
@@ -474,6 +468,12 @@
    "id": "b3f2fa12fdacb6d468be971466665f91",
    "company": "Bosch Group",
    "role": "Internship For Software Engineer - Mobility Electronic Engineering (me/eta-hk) - (6 Months)",
+   "location": "Hong Kong"
+  },
+  "9f8109dfac3668451e849a116d3aea98": {
+   "id": "9f8109dfac3668451e849a116d3aea98",
+   "company": "Schneider Electric",
+   "role": "Assitant Software Engineer",
    "location": "Hong Kong"
   },
   "1b1512a6b62d66f572512f63e5a60771": {
@@ -818,6 +818,12 @@
    "role": "Sales Associate (calvin Klein)",
    "location": "Hong Kong"
   },
+  "8b40a8c57f214abbacf2db3bb301a6d6": {
+   "id": "8b40a8c57f214abbacf2db3bb301a6d6",
+   "company": "JL",
+   "role": "Customer Services Assistant",
+   "location": "Hong Kong"
+  },
   "8fb8c9b54aa948d4dce8920a65dc4a23": {
    "id": "8fb8c9b54aa948d4dce8920a65dc4a23",
    "company": "Richemont Australia Pty Ltd",
@@ -835,12 +841,6 @@
    "company": "Hong Kong Jockey Club -THE-",
    "role": "馬術事務助理 (鯉魚門公眾騎術學校) Equestrian Assistant (lei Yue Mun Public Riding School)",
    "location": "Lei Yue Mun"
-  },
-  "bbc78943fe0e25bfed9975575e69b2b8": {
-   "id": "bbc78943fe0e25bfed9975575e69b2b8",
-   "company": "JL",
-   "role": "Customer Services Assistant",
-   "location": "Hong Kong"
   },
   "fe37f2881eb4d3a63f4e6723c20b26be": {
    "id": "fe37f2881eb4d3a63f4e6723c20b26be",
