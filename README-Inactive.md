@@ -596,4 +596,14 @@
 <tr><td>Estée Lauder</td><td>Marketing Intern, Regional Brands (jan-jun 2027, 6 Months Internship)</td><td>Hong Kong</td><td>2026-12-16</td></tr>
 <tr><td>224</td><td>Intern, Financial Markets Hong Kong</td><td>Hong Kong</td><td>2026-12-16</td></tr>
 <tr><td>JL</td><td>Customer Services Assistant</td><td>Hong Kong</td><td>2026-12-16</td></tr>
+<tr><td>Lidl & Kaufland Asia</td><td>Intern (trend &amp; Design) - Hk (oct 26 - Jan 27)</td><td>Hong Kong</td><td>2026-12-17</td></tr>
+<tr><td>Lactalis Group</td><td>Stagiaire Supply Chain - Customer Service (h/f) - 6 Mois - Hong Kong</td><td>Hong Kong</td><td>2026-12-17</td></tr>
+<tr><td>John Hancock (Manulife)</td><td>Actuarial Internship Program 2027 (6.5 Months)</td><td>Hong Kong</td><td>2026-12-17</td></tr>
+<tr><td>Interactive Brokers Group, Inc.</td><td>Compliance-apac - Analyst - Trade Surveillance</td><td>Hong Kong</td><td>2026-12-17</td></tr>
+<tr><td>Manulife Financial Inc</td><td>Actuarial Specialist</td><td>Hong Kong</td><td>2026-12-17</td></tr>
+<tr><td>Calvin Klein</td><td>Part-time Sales Associate 兼職售貨員 - Calvin Klein Jeans / Underwear</td><td>Hong Kong</td><td>2026-12-17</td></tr>
+<tr><td>Tommy Hilfiger</td><td>Part-time Sales Associate 兼職售貨員 - Tommy Hilfiger</td><td>Hong Kong</td><td>2026-12-17</td></tr>
+<tr><td>Calvin Klein</td><td>Sales Associate 售貨員 - Calvin Klein Jeans / Underwear</td><td>Hong Kong</td><td>2026-12-17</td></tr>
+<tr><td>Tommy Hilfiger</td><td>Sales Associate 售貨員 - Tommy Hilfiger</td><td>Hong Kong</td><td>2026-12-17</td></tr>
+<tr><td>Calvin Klein</td><td>Sales Associate (calvin Klein)</td><td>Hong Kong</td><td>2026-12-17</td></tr>
 </table>
