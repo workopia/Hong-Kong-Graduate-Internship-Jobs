@@ -606,4 +606,6 @@
 <tr><td>Calvin Klein</td><td>Sales Associate 售貨員 - Calvin Klein Jeans / Underwear</td><td>Hong Kong</td><td>2026-12-17</td></tr>
 <tr><td>Tommy Hilfiger</td><td>Sales Associate 售貨員 - Tommy Hilfiger</td><td>Hong Kong</td><td>2026-12-17</td></tr>
 <tr><td>Calvin Klein</td><td>Sales Associate (calvin Klein)</td><td>Hong Kong</td><td>2026-12-17</td></tr>
+<tr><td>AIA Australia Limited</td><td>Product Pricing, Intern</td><td>Hong Kong</td><td>2026-12-18</td></tr>
+<tr><td>Bottega Veneta</td><td>Bottega Veneta Part Time Sales</td><td>Hong Kong</td><td>2026-12-18</td></tr>
 </table>

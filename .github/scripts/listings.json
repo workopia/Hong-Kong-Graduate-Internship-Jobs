@@ -9,11 +9,11 @@
   "site_slug": "hong-kong",
   "lang": "en",
   "site_live": false,
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "window_days": 60,
   "total_site_jobs_str": "8.0M+",
-  "country_live_total": 999,
-  "generated_at": "2026-12-17T00:07:23.082Z"
+  "country_live_total": 1004,
+  "generated_at": "2026-12-18T00:06:46.077Z"
  },
  "categories": [
   {
@@ -76,7 +76,24 @@
  "listings": [
   {
    "salary_display": null,
-   "id": "f64df66b347f099e45597a9bae32a04a",
+   "id": "6033207f9c8390e4ec80ce15b0b74cf2",
+   "source": "Workopia",
+   "company_name": "Atkinsrealis",
+   "company_hi_slug": "atkinsrealis",
+   "title": "Winter Internship",
+   "location": "Hong Kong",
+   "skills": "Hands-on experience in, Assist engineers with ",
+   "sponsorship": false,
+   "hot": false,
+   "date_posted": "2026-12-17T11:45:10.908Z",
+   "active": true,
+   "url": "https://workopia.io/jobs/6033207f9c8390e4ec80ce15b0b74cf2",
+   "category": "grad",
+   "tier": "Intern"
+  },
+  {
+   "salary_display": null,
+   "id": "03968401e7bd25a3656fa4420329896f",
    "source": "Workopia",
    "company_name": "AIA Australia Limited",
    "company_hi_slug": "aia-australia",
@@ -85,9 +102,9 @@
    "skills": "Data analysis, Financial modeling",
    "sponsorship": false,
    "hot": false,
-   "date_posted": "2026-12-15T11:33:53.387Z",
+   "date_posted": "2026-12-17T04:47:16.916Z",
    "active": true,
-   "url": "https://workopia.io/jobs/f64df66b347f099e45597a9bae32a04a",
+   "url": "https://workopia.io/jobs/03968401e7bd25a3656fa4420329896f",
    "category": "grad",
    "tier": "Intern"
   },
@@ -1452,6 +1469,23 @@
    "tier": "Entry-level"
   },
   {
+   "salary_display": "HK$20k–32k/mo*",
+   "id": "0df800c8e8f22eec13d9c37798d9beb4",
+   "source": "Workopia",
+   "company_name": "EPAM",
+   "company_hi_slug": "epam",
+   "title": "Software Engineer (Java - Electronic Trading)",
+   "location": "Hong Kong SAR",
+   "skills": "Java development, Electronic Trading",
+   "sponsorship": false,
+   "hot": false,
+   "date_posted": null,
+   "active": true,
+   "url": "https://workopia.io/jobs/0df800c8e8f22eec13d9c37798d9beb4",
+   "category": "tech",
+   "tier": "Entry-level"
+  },
+  {
    "salary_display": null,
    "id": "5daf1550dd1704eef0a0b2733fe44cc8",
    "source": "Workopia",
@@ -2048,7 +2082,7 @@
   },
   {
    "salary_display": "HK$17k–25k/mo*",
-   "id": "ca0ee64f1e7e8cf951ff86cf34fc2df8",
+   "id": "d7dffb35c30af95874c9d733c46c2a00",
    "source": "Workopia",
    "company_name": "Bottega Veneta",
    "company_hi_slug": "bottega-veneta",
@@ -2057,9 +2091,9 @@
    "skills": "Luxury retail sales, Customer relationship ",
    "sponsorship": false,
    "hot": false,
-   "date_posted": "2026-12-12T04:24:45.389Z",
+   "date_posted": "2026-12-17T07:49:34.861Z",
    "active": true,
-   "url": "https://workopia.io/jobs/ca0ee64f1e7e8cf951ff86cf34fc2df8",
+   "url": "https://workopia.io/jobs/d7dffb35c30af95874c9d733c46c2a00",
    "category": "sales",
    "tier": "Entry-level"
   },
@@ -2214,6 +2248,23 @@
    "active": true,
    "url": "https://workopia.io/jobs/8909d6f2af19a1424380de5124ad440d",
    "category": "sales",
+   "tier": "Entry-level"
+  },
+  {
+   "salary_display": "$91/hr",
+   "id": "19489cda4f2f36a6ed9ab5f3485c3ed0",
+   "source": "Workopia",
+   "company_name": "Hong Kong Jockey Club -THE-",
+   "company_hi_slug": "hong-kong-jockey-club-the",
+   "title": "Part Time Pcoc Administration Assistant",
+   "location": "Sha Tin +1",
+   "skills": "office administration, data entry",
+   "sponsorship": false,
+   "hot": false,
+   "date_posted": "2026-12-17T16:58:30.983Z",
+   "active": true,
+   "url": "https://workopia.io/jobs/19489cda4f2f36a6ed9ab5f3485c3ed0",
+   "category": "admin",
    "tier": "Entry-level"
   },
   {

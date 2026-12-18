@@ -1,9 +1,15 @@
 {
- "asOf": "2026-12-17",
- "count": 146,
+ "asOf": "2026-12-18",
+ "count": 149,
  "jobs": {
-  "f64df66b347f099e45597a9bae32a04a": {
-   "id": "f64df66b347f099e45597a9bae32a04a",
+  "6033207f9c8390e4ec80ce15b0b74cf2": {
+   "id": "6033207f9c8390e4ec80ce15b0b74cf2",
+   "company": "Atkinsrealis",
+   "role": "Winter Internship",
+   "location": "Hong Kong"
+  },
+  "03968401e7bd25a3656fa4420329896f": {
+   "id": "03968401e7bd25a3656fa4420329896f",
    "company": "AIA Australia Limited",
    "role": "Product Pricing, Intern",
    "location": "Hong Kong"
@@ -488,6 +494,12 @@
    "role": "Quantitative Developer (Singapore, Hong Kong)",
    "location": "Singapore +1"
   },
+  "0df800c8e8f22eec13d9c37798d9beb4": {
+   "id": "0df800c8e8f22eec13d9c37798d9beb4",
+   "company": "EPAM",
+   "role": "Software Engineer (Java - Electronic Trading)",
+   "location": "Hong Kong SAR"
+  },
   "5daf1550dd1704eef0a0b2733fe44cc8": {
    "id": "5daf1550dd1704eef0a0b2733fe44cc8",
    "company": "Intact Financial",
@@ -698,8 +710,8 @@
    "role": "Technician",
    "location": "Hong Kong"
   },
-  "ca0ee64f1e7e8cf951ff86cf34fc2df8": {
-   "id": "ca0ee64f1e7e8cf951ff86cf34fc2df8",
+  "d7dffb35c30af95874c9d733c46c2a00": {
+   "id": "d7dffb35c30af95874c9d733c46c2a00",
    "company": "Bottega Veneta",
    "role": "Bottega Veneta Part Time Sales",
    "location": "Hong Kong"
@@ -757,6 +769,12 @@
    "company": "H&M",
    "role": "Copy Of Full Time Sales Advisor (pacific Place, Admiralty)",
    "location": "Hong Kong"
+  },
+  "19489cda4f2f36a6ed9ab5f3485c3ed0": {
+   "id": "19489cda4f2f36a6ed9ab5f3485c3ed0",
+   "company": "Hong Kong Jockey Club -THE-",
+   "role": "Part Time Pcoc Administration Assistant",
+   "location": "Sha Tin +1"
   },
   "2c72abef432abcc1b6a2954848e159b0": {
    "id": "2c72abef432abcc1b6a2954848e159b0",
