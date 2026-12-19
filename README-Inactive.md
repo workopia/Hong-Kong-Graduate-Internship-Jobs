@@ -608,4 +608,5 @@
 <tr><td>Calvin Klein</td><td>Sales Associate (calvin Klein)</td><td>Hong Kong</td><td>2026-12-17</td></tr>
 <tr><td>AIA Australia Limited</td><td>Product Pricing, Intern</td><td>Hong Kong</td><td>2026-12-18</td></tr>
 <tr><td>Bottega Veneta</td><td>Bottega Veneta Part Time Sales</td><td>Hong Kong</td><td>2026-12-18</td></tr>
+<tr><td>Boston Consulting Group</td><td>Part-time Assistant, Internship, Hong Kong</td><td>Hong Kong</td><td>2026-12-19</td></tr>
 </table>

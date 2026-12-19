@@ -1,7 +1,13 @@
 {
- "asOf": "2026-12-18",
+ "asOf": "2026-12-19",
  "count": 149,
  "jobs": {
+  "65b7f08220df44775e13b759a87e25e7": {
+   "id": "65b7f08220df44775e13b759a87e25e7",
+   "company": "MARSH MCLENNAN",
+   "role": "Investment Sales Intern (6-month Full Time Internship)",
+   "location": "Hong Kong"
+  },
   "6033207f9c8390e4ec80ce15b0b74cf2": {
    "id": "6033207f9c8390e4ec80ce15b0b74cf2",
    "company": "Atkinsrealis",
@@ -438,12 +444,6 @@
    "id": "329ced1d25245bd6654f1b4a560ad192",
    "company": "Hong Kong Productivity Council",
    "role": "Intern, Ai & Innovation Lab",
-   "location": "Hong Kong"
-  },
-  "b5e5793559d56135ed2d2bdb3db5c3b2": {
-   "id": "b5e5793559d56135ed2d2bdb3db5c3b2",
-   "company": "Boston Consulting Group",
-   "role": "Part-time Assistant, Internship, Hong Kong",
    "location": "Hong Kong"
   },
   "370314867e7c95570bc609ffb45e6e13": {
