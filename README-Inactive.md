@@ -609,4 +609,14 @@
 <tr><td>AIA Australia Limited</td><td>Product Pricing, Intern</td><td>Hong Kong</td><td>2026-12-18</td></tr>
 <tr><td>Bottega Veneta</td><td>Bottega Veneta Part Time Sales</td><td>Hong Kong</td><td>2026-12-18</td></tr>
 <tr><td>Boston Consulting Group</td><td>Part-time Assistant, Internship, Hong Kong</td><td>Hong Kong</td><td>2026-12-19</td></tr>
+<tr><td>蚂蚁集团</td><td>业务发展支持实习生-antbank</td><td>中国香港</td><td>2026-12-20</td></tr>
+<tr><td>Hong Kong Productivity Council</td><td>Intern (generative Ai Project Support), Government Efficacy & Ai Solution</td><td>Hong Kong</td><td>2026-12-20</td></tr>
+<tr><td>Hong Kong Productivity Council</td><td>Intern (aiot And Data Analytics Project Support), Smart Infrastructure & Aiot</td><td>Hong Kong</td><td>2026-12-20</td></tr>
+<tr><td>Hong Kong Productivity Council</td><td>Intern, Ai & Innovation Lab</td><td>Hong Kong</td><td>2026-12-20</td></tr>
+<tr><td>Hong Kong Productivity Council</td><td>Analyst (intern), Ai Development</td><td>Hong Kong</td><td>2026-12-20</td></tr>
+<tr><td>Infineon</td><td>Internship - Ai Engineer</td><td>Hong Kong</td><td>2026-12-20</td></tr>
+<tr><td>Hong Kong Productivity Council</td><td>Technical Officer, Ai Agents & Data Analytics For Ai City Brain</td><td>Hong Kong</td><td>2026-12-20</td></tr>
+<tr><td>DV Group Ltd</td><td>Quantitative Trading Intern (dv Qes)</td><td>Hong Kong</td><td>2026-12-20</td></tr>
+<tr><td>DV Group Ltd</td><td>2027 Quantitative Trader Graduate (dv Qes)</td><td>Hong Kong</td><td>2026-12-20</td></tr>
+<tr><td>DV Group Ltd</td><td>2027 Quantitative Researcher Graduate (dv Qes)</td><td>Hong Kong</td><td>2026-12-20</td></tr>
 </table>

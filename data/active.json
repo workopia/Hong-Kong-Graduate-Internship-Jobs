@@ -1,7 +1,13 @@
 {
- "asOf": "2026-12-19",
- "count": 149,
+ "asOf": "2026-12-20",
+ "count": 140,
  "jobs": {
+  "c3695291467e31da65a84590cc932b7a": {
+   "id": "c3695291467e31da65a84590cc932b7a",
+   "company": "Bloomberg LP",
+   "role": "2027 Bloomberg Intelligence Research Associate Internship - Hong Kong",
+   "location": "Hong Kong"
+  },
   "65b7f08220df44775e13b759a87e25e7": {
    "id": "65b7f08220df44775e13b759a87e25e7",
    "company": "MARSH MCLENNAN",
@@ -422,30 +428,6 @@
    "role": "Health & Benefits Consulting Intern (6-months Internship)",
    "location": "Hong Kong"
   },
-  "1f268c12a39db517ddc91050ea2294fc": {
-   "id": "1f268c12a39db517ddc91050ea2294fc",
-   "company": "蚂蚁集团",
-   "role": "业务发展支持实习生-antbank",
-   "location": "中国香港"
-  },
-  "707157b43cb4da2a45f35d799de09c57": {
-   "id": "707157b43cb4da2a45f35d799de09c57",
-   "company": "Hong Kong Productivity Council",
-   "role": "Intern (generative Ai Project Support), Government Efficacy & Ai Solution",
-   "location": "Hong Kong"
-  },
-  "5aae4df6586355f711fb6612dc6e078e": {
-   "id": "5aae4df6586355f711fb6612dc6e078e",
-   "company": "Hong Kong Productivity Council",
-   "role": "Intern (aiot And Data Analytics Project Support), Smart Infrastructure & Aiot",
-   "location": "Hong Kong"
-  },
-  "329ced1d25245bd6654f1b4a560ad192": {
-   "id": "329ced1d25245bd6654f1b4a560ad192",
-   "company": "Hong Kong Productivity Council",
-   "role": "Intern, Ai & Innovation Lab",
-   "location": "Hong Kong"
-  },
   "370314867e7c95570bc609ffb45e6e13": {
    "id": "370314867e7c95570bc609ffb45e6e13",
    "company": "Rolls-Royce",
@@ -506,18 +488,6 @@
    "role": "Data Scientist - Internship/co-op (winter)",
    "location": "Hong Kong"
   },
-  "dd191fa709443d14886f52b48ac4baa2": {
-   "id": "dd191fa709443d14886f52b48ac4baa2",
-   "company": "Hong Kong Productivity Council",
-   "role": "Analyst (intern), Ai Development",
-   "location": "Hong Kong"
-  },
-  "897b1f9df4aa79c0e970d319b8ddd12c": {
-   "id": "897b1f9df4aa79c0e970d319b8ddd12c",
-   "company": "Infineon",
-   "role": "Internship - Ai Engineer",
-   "location": "Hong Kong"
-  },
   "c16424ff0ba8b40982ae55559e9c9c7b": {
    "id": "c16424ff0ba8b40982ae55559e9c9c7b",
    "company": "Millennium Management",
@@ -560,12 +530,6 @@
    "role": "Ai Engineer",
    "location": "Hong Kong"
   },
-  "99268a0bcfa92babbc42c56f5cf1d90a": {
-   "id": "99268a0bcfa92babbc42c56f5cf1d90a",
-   "company": "Hong Kong Productivity Council",
-   "role": "Technical Officer, Ai Agents & Data Analytics For Ai City Brain",
-   "location": "Hong Kong"
-  },
   "a02a6e7e18b425d1b0bd9418d0e742d8": {
    "id": "a02a6e7e18b425d1b0bd9418d0e742d8",
    "company": "Reinsurance Group of America",
@@ -600,24 +564,6 @@
    "id": "d4b40285557a79b043f442d380748d49",
    "company": "Milliman",
    "role": "Actuarial Internship - General Insurance & Health",
-   "location": "Hong Kong"
-  },
-  "8d63bc75c798ffc779b9e56d5d2e9e5b": {
-   "id": "8d63bc75c798ffc779b9e56d5d2e9e5b",
-   "company": "DV Group Ltd",
-   "role": "Quantitative Trading Intern (dv Qes)",
-   "location": "Hong Kong"
-  },
-  "69436ef2d7aa926f08ca8cb208352148": {
-   "id": "69436ef2d7aa926f08ca8cb208352148",
-   "company": "DV Group Ltd",
-   "role": "2027 Quantitative Trader Graduate (dv Qes)",
-   "location": "Hong Kong"
-  },
-  "ae391c56b66f6249feebff03a77c9e39": {
-   "id": "ae391c56b66f6249feebff03a77c9e39",
-   "company": "DV Group Ltd",
-   "role": "2027 Quantitative Researcher Graduate (dv Qes)",
    "location": "Hong Kong"
   },
   "49cdaf7f3001519e0eb777d4eb1f788e": {
