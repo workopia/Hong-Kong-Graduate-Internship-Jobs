@@ -619,4 +619,7 @@
 <tr><td>DV Group Ltd</td><td>Quantitative Trading Intern (dv Qes)</td><td>Hong Kong</td><td>2026-12-20</td></tr>
 <tr><td>DV Group Ltd</td><td>2027 Quantitative Trader Graduate (dv Qes)</td><td>Hong Kong</td><td>2026-12-20</td></tr>
 <tr><td>DV Group Ltd</td><td>2027 Quantitative Researcher Graduate (dv Qes)</td><td>Hong Kong</td><td>2026-12-20</td></tr>
+<tr><td>S&P Global Inc.</td><td>Market Intelligence Revenue Associate Internship</td><td>Hong Kong</td><td>2026-12-21</td></tr>
+<tr><td>Marsh & McLennan Companies Inc</td><td>Health & Benefits Consulting Intern (6-months Internship)</td><td>Hong Kong</td><td>2026-12-21</td></tr>
+<tr><td>The University of Hong Kong</td><td>Fractional Clerk Ii (holding The Functional Title Of Executive Assistant) In The Joint Universities Computer Centre (jucc)</td><td>Hong Kong</td><td>2026-12-21</td></tr>
 </table>

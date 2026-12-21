@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-20",
- "count": 140,
+ "asOf": "2026-12-21",
+ "count": 137,
  "jobs": {
   "c3695291467e31da65a84590cc932b7a": {
    "id": "c3695291467e31da65a84590cc932b7a",
@@ -416,18 +416,6 @@
    "role": "Finance – Product Control – Intern",
    "location": "Hong Kong"
   },
-  "2585157bbe3e6fed9bfcb22290439bff": {
-   "id": "2585157bbe3e6fed9bfcb22290439bff",
-   "company": "S&P Global Inc.",
-   "role": "Market Intelligence Revenue Associate Internship",
-   "location": "Hong Kong"
-  },
-  "52b5bf6efd1b2456183ba4726d43bf94": {
-   "id": "52b5bf6efd1b2456183ba4726d43bf94",
-   "company": "Marsh & McLennan Companies Inc",
-   "role": "Health & Benefits Consulting Intern (6-months Internship)",
-   "location": "Hong Kong"
-  },
   "370314867e7c95570bc609ffb45e6e13": {
    "id": "370314867e7c95570bc609ffb45e6e13",
    "company": "Rolls-Royce",
@@ -834,12 +822,6 @@
    "id": "51a7d8489addd57b71c559c02644e809",
    "company": "Williams Lea",
    "role": "Administrative Associate",
-   "location": "Hong Kong"
-  },
-  "3cd799e9ca506f380a7641492ea1ce25": {
-   "id": "3cd799e9ca506f380a7641492ea1ce25",
-   "company": "The University of Hong Kong",
-   "role": "Fractional Clerk Ii (holding The Functional Title Of Executive Assistant) In The Joint Universities Computer Centre (jucc)",
    "location": "Hong Kong"
   }
  }
