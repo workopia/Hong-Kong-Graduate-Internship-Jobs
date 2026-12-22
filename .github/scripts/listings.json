@@ -9,11 +9,11 @@
   "site_slug": "hong-kong",
   "lang": "en",
   "site_live": false,
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "window_days": 60,
   "total_site_jobs_str": "8.0M+",
-  "country_live_total": 1003,
-  "generated_at": "2026-12-21T00:08:56.060Z"
+  "country_live_total": 998,
+  "generated_at": "2026-12-22T00:06:49.239Z"
  },
  "categories": [
   {
@@ -74,6 +74,23 @@
   }
  ],
  "listings": [
+  {
+   "salary_display": null,
+   "id": "831aa5d4ea52f27a21a87e5caffc6c90",
+   "source": "Workopia",
+   "company_name": "ING",
+   "company_hi_slug": "ing",
+   "title": "Intern, Transaction Services Hk",
+   "location": "Hong Kong",
+   "skills": "Trade Finance, Supply Chain Finance",
+   "sponsorship": false,
+   "hot": false,
+   "date_posted": "2026-12-21T19:41:47.115Z",
+   "active": true,
+   "url": "https://workopia.io/jobs/831aa5d4ea52f27a21a87e5caffc6c90",
+   "category": "grad",
+   "tier": "Intern"
+  },
   {
    "salary_display": null,
    "id": "c3695291467e31da65a84590cc932b7a",
@@ -1640,6 +1657,23 @@
   },
   {
    "salary_display": "HK$20k–32k/mo*",
+   "id": "ee0a2f4210645cede81c0f15e1abf595",
+   "source": "Workopia",
+   "company_name": "Gravitas Recruitment Group",
+   "company_hi_slug": null,
+   "title": "Business Analyst",
+   "location": "Hong Kong",
+   "skills": "Requirements gathering, User story creation",
+   "sponsorship": false,
+   "hot": false,
+   "date_posted": "2026-12-21T09:04:44.793Z",
+   "active": true,
+   "url": "https://workopia.io/jobs/ee0a2f4210645cede81c0f15e1abf595",
+   "category": "finance",
+   "tier": "Entry-level"
+  },
+  {
+   "salary_display": "HK$20k–32k/mo*",
    "id": "49cdaf7f3001519e0eb777d4eb1f788e",
    "source": "Workopia",
    "company_name": "OKX",
@@ -2043,23 +2077,6 @@
    "date_posted": "2026-10-29T12:50:53.835Z",
    "active": true,
    "url": "https://workopia.io/jobs/34ad04127adba372f511d4edafe2e5df",
-   "category": "sales",
-   "tier": "Entry-level"
-  },
-  {
-   "salary_display": "HK$17k–25k/mo*",
-   "id": "8909d6f2af19a1424380de5124ad440d",
-   "source": "Workopia",
-   "company_name": "H&M",
-   "company_hi_slug": "h-m",
-   "title": "Copy Of Full Time Sales Advisor (pacific Place, Admiralty)",
-   "location": "Hong Kong",
-   "skills": "customer service, sales support",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-10-22T12:59:43.467Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/8909d6f2af19a1424380de5124ad440d",
    "category": "sales",
    "tier": "Entry-level"
   },
