@@ -623,4 +623,9 @@
 <tr><td>Marsh & McLennan Companies Inc</td><td>Health & Benefits Consulting Intern (6-months Internship)</td><td>Hong Kong</td><td>2026-12-21</td></tr>
 <tr><td>The University of Hong Kong</td><td>Fractional Clerk Ii (holding The Functional Title Of Executive Assistant) In The Joint Universities Computer Centre (jucc)</td><td>Hong Kong</td><td>2026-12-21</td></tr>
 <tr><td>H&M</td><td>Copy Of Full Time Sales Advisor (pacific Place, Admiralty)</td><td>Hong Kong</td><td>2026-12-22</td></tr>
+<tr><td>Richemont</td><td>Intern</td><td>Hong Kong</td><td>2026-12-23</td></tr>
+<tr><td>Computershare</td><td>Internship, Financial Services (competitive Paid)</td><td>Hong Kong</td><td>2026-12-23</td></tr>
+<tr><td>Huatai Securities (HK)</td><td>Finance – Product Control – Intern</td><td>Hong Kong</td><td>2026-12-23</td></tr>
+<tr><td>The University of Hong Kong</td><td>Ai Engineer</td><td>Hong Kong</td><td>2026-12-23</td></tr>
+<tr><td>Williams Lea</td><td>Administrative Associate</td><td>Hong Kong</td><td>2026-12-23</td></tr>
 </table>

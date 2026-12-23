@@ -1,11 +1,35 @@
 {
- "asOf": "2026-12-22",
- "count": 138,
+ "asOf": "2026-12-23",
+ "count": 137,
  "jobs": {
+  "d9ff3c8ae480c798db0bfcbc967fceb2": {
+   "id": "d9ff3c8ae480c798db0bfcbc967fceb2",
+   "company": "Richemont",
+   "role": "Intern",
+   "location": "Hong Kong"
+  },
+  "f8df6a198708e5cf61e9aaba6b855943": {
+   "id": "f8df6a198708e5cf61e9aaba6b855943",
+   "company": "Novartis",
+   "role": "Pharmacy Intern",
+   "location": "Hong Kong"
+  },
+  "31b678fdf53189617c6b601880872ca1": {
+   "id": "31b678fdf53189617c6b601880872ca1",
+   "company": "Balenciaga",
+   "role": "Balenciaga Client Engagement Intern",
+   "location": "Hong Kong"
+  },
   "831aa5d4ea52f27a21a87e5caffc6c90": {
    "id": "831aa5d4ea52f27a21a87e5caffc6c90",
    "company": "ING",
    "role": "Intern, Transaction Services Hk",
+   "location": "Hong Kong"
+  },
+  "ccecb95d8f791eaa4f901f59922e94c1": {
+   "id": "ccecb95d8f791eaa4f901f59922e94c1",
+   "company": "Louis Vuitton",
+   "role": "Internship – Strategic Communication",
    "location": "Hong Kong"
   },
   "c3695291467e31da65a84590cc932b7a": {
@@ -36,12 +60,6 @@
    "id": "5b6220ed200e71b51d0b8077284fed84",
    "company": "Puma",
    "role": "Intern Development Apparel",
-   "location": "Hong Kong"
-  },
-  "9c4598f9081e40429fe0238962b38f11": {
-   "id": "9c4598f9081e40429fe0238962b38f11",
-   "company": "Richemont",
-   "role": "Intern",
    "location": "Hong Kong"
   },
   "17780383289b62300e53febd14eef23d": {
@@ -410,18 +428,6 @@
    "role": "Internship Program (hong Kong) (at Least Three Working Days)",
    "location": "Hong Kong"
   },
-  "02a27429ef66d0fcd9cd480fd8fac91b": {
-   "id": "02a27429ef66d0fcd9cd480fd8fac91b",
-   "company": "Computershare",
-   "role": "Internship, Financial Services (competitive Paid)",
-   "location": "Hong Kong"
-  },
-  "267f9d39cc167c5d4fa81ddf16394fe1": {
-   "id": "267f9d39cc167c5d4fa81ddf16394fe1",
-   "company": "Huatai Securities (HK)",
-   "role": "Finance – Product Control – Intern",
-   "location": "Hong Kong"
-  },
   "370314867e7c95570bc609ffb45e6e13": {
    "id": "370314867e7c95570bc609ffb45e6e13",
    "company": "Rolls-Royce",
@@ -516,12 +522,6 @@
    "id": "cf3ecca7238cebae9ed6ae46293cacce",
    "company": "Hong Kong Productivity Council",
    "role": "Assistant Engineer, Embodied Ai",
-   "location": "Hong Kong"
-  },
-  "ae4fd8c4209a594bd206c70f6c48f6da": {
-   "id": "ae4fd8c4209a594bd206c70f6c48f6da",
-   "company": "The University of Hong Kong",
-   "role": "Ai Engineer",
    "location": "Hong Kong"
   },
   "a02a6e7e18b425d1b0bd9418d0e742d8": {
@@ -822,12 +822,6 @@
    "id": "8b738f26668f9486a6e036272c0e731e",
    "company": "Airbus SE",
    "role": "Executive Assistant",
-   "location": "Hong Kong"
-  },
-  "51a7d8489addd57b71c559c02644e809": {
-   "id": "51a7d8489addd57b71c559c02644e809",
-   "company": "Williams Lea",
-   "role": "Administrative Associate",
    "location": "Hong Kong"
   }
  }
