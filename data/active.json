@@ -1,7 +1,13 @@
 {
- "asOf": "2026-12-23",
- "count": 137,
+ "asOf": "2026-12-24",
+ "count": 138,
  "jobs": {
+  "d3edf8a9fd5c7b8ed73b07e520fac12b": {
+   "id": "d3edf8a9fd5c7b8ed73b07e520fac12b",
+   "company": "AIA Australia Limited",
+   "role": "Internal Audit Data Analytics, Intern",
+   "location": "Hong Kong"
+  },
   "d9ff3c8ae480c798db0bfcbc967fceb2": {
    "id": "d9ff3c8ae480c798db0bfcbc967fceb2",
    "company": "Richemont",
