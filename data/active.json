@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-24",
- "count": 138,
+ "asOf": "2026-12-25",
+ "count": 135,
  "jobs": {
   "d3edf8a9fd5c7b8ed73b07e520fac12b": {
    "id": "d3edf8a9fd5c7b8ed73b07e520fac12b",
@@ -422,18 +422,6 @@
    "role": "Health & Benefits Consulting Intern (6-months Internship)",
    "location": "Hong Kong"
   },
-  "43f8758d319b0db1788411c718991b14": {
-   "id": "43f8758d319b0db1788411c718991b14",
-   "company": "DBS Bank",
-   "role": "2026 Pbtpc Winter Intern",
-   "location": "Hong Kong"
-  },
-  "6b7d428633830732b485aad4d5f02c5d": {
-   "id": "6b7d428633830732b485aad4d5f02c5d",
-   "company": "FINN Partners",
-   "role": "Internship Program (hong Kong) (at Least Three Working Days)",
-   "location": "Hong Kong"
-  },
   "370314867e7c95570bc609ffb45e6e13": {
    "id": "370314867e7c95570bc609ffb45e6e13",
    "company": "Rolls-Royce",
@@ -642,12 +630,6 @@
    "id": "fbe25b14c3f4f19098505133b3120710",
    "company": "Qube Research And Technology",
    "role": "Quantitative Developer - Production",
-   "location": "Hong Kong"
-  },
-  "149dd324deecac6292db257063f66e0a": {
-   "id": "149dd324deecac6292db257063f66e0a",
-   "company": "DBS Bank",
-   "role": "Cdd Specialist, Know Your Customer, Sme Banking",
    "location": "Hong Kong"
   },
   "a94a338e2c0a720f6fd6875184c95430": {

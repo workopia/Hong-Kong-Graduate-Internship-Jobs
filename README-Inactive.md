@@ -628,4 +628,7 @@
 <tr><td>Huatai Securities (HK)</td><td>Finance – Product Control – Intern</td><td>Hong Kong</td><td>2026-12-23</td></tr>
 <tr><td>The University of Hong Kong</td><td>Ai Engineer</td><td>Hong Kong</td><td>2026-12-23</td></tr>
 <tr><td>Williams Lea</td><td>Administrative Associate</td><td>Hong Kong</td><td>2026-12-23</td></tr>
+<tr><td>DBS Bank</td><td>2026 Pbtpc Winter Intern</td><td>Hong Kong</td><td>2026-12-25</td></tr>
+<tr><td>FINN Partners</td><td>Internship Program (hong Kong) (at Least Three Working Days)</td><td>Hong Kong</td><td>2026-12-25</td></tr>
+<tr><td>DBS Bank</td><td>Cdd Specialist, Know Your Customer, Sme Banking</td><td>Hong Kong</td><td>2026-12-25</td></tr>
 </table>
