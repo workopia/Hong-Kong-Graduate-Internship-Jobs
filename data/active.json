@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-25",
- "count": 135,
+ "asOf": "2026-12-26",
+ "count": 133,
  "jobs": {
   "d3edf8a9fd5c7b8ed73b07e520fac12b": {
    "id": "d3edf8a9fd5c7b8ed73b07e520fac12b",
@@ -416,12 +416,6 @@
    "role": "2027 2h Actuarial Internship Programme, Aia Group Office",
    "location": "Hong Kong"
   },
-  "a11b72065bbc1c7a927d3da43c7f8ff2": {
-   "id": "a11b72065bbc1c7a927d3da43c7f8ff2",
-   "company": "MARSH MCLENNAN",
-   "role": "Health & Benefits Consulting Intern (6-months Internship)",
-   "location": "Hong Kong"
-  },
   "370314867e7c95570bc609ffb45e6e13": {
    "id": "370314867e7c95570bc609ffb45e6e13",
    "company": "Rolls-Royce",
@@ -463,12 +457,6 @@
    "company": "Qube Research And Technology",
    "role": "Software Engineer - Data Platforms",
    "location": "Hong Kong"
-  },
-  "361391b934d4c910": {
-   "id": "361391b934d4c910",
-   "company": "STANDARD CHARTERED BANK (SINGAPORE) LIMITED",
-   "role": "Quantitative Developer (Singapore, Hong Kong)",
-   "location": "Singapore +1"
   },
   "0df800c8e8f22eec13d9c37798d9beb4": {
    "id": "0df800c8e8f22eec13d9c37798d9beb4",

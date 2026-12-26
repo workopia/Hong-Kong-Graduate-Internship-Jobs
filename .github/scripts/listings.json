@@ -9,11 +9,11 @@
   "site_slug": "hong-kong",
   "lang": "en",
   "site_live": false,
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "window_days": 60,
   "total_site_jobs_str": "8.0M+",
-  "country_live_total": 999,
-  "generated_at": "2026-12-25T00:08:57.590Z"
+  "country_live_total": 993,
+  "generated_at": "2026-12-26T00:08:50.476Z"
  },
  "categories": [
   {
@@ -1249,23 +1249,6 @@
   },
   {
    "salary_display": null,
-   "id": "a11b72065bbc1c7a927d3da43c7f8ff2",
-   "source": "Workopia",
-   "company_name": "MARSH MCLENNAN",
-   "company_hi_slug": "marsh-mclennan",
-   "title": "Health & Benefits Consulting Intern (6-months Internship)",
-   "location": "Hong Kong",
-   "skills": "Microsoft Office profi, English language profi",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-10-26T13:19:21.483Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/a11b72065bbc1c7a927d3da43c7f8ff2",
-   "category": "grad",
-   "tier": "Intern"
-  },
-  {
-   "salary_display": null,
    "id": "370314867e7c95570bc609ffb45e6e13",
    "source": "Workopia",
    "company_name": "Rolls-Royce",
@@ -1380,23 +1363,6 @@
    "date_posted": "2026-11-11T10:00:13.000Z",
    "active": true,
    "url": "https://workopia.io/jobs/4e6123b22526cad971b82dcc2bef6bc1",
-   "category": "tech",
-   "tier": "Entry-level"
-  },
-  {
-   "salary_display": "HK$20k–32k/mo*",
-   "id": "361391b934d4c910",
-   "source": "Workopia",
-   "company_name": "STANDARD CHARTERED BANK (SINGAPORE) LIMITED",
-   "company_hi_slug": "standard-chartered-bank",
-   "title": "Quantitative Developer (Singapore, Hong Kong)",
-   "location": "Singapore +1",
-   "skills": "Haskell programming, functional programming",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-10-27T00:00:00.000Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/361391b934d4c910",
    "category": "tech",
    "tier": "Entry-level"
   },

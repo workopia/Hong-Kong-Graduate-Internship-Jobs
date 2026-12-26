@@ -631,4 +631,6 @@
 <tr><td>DBS Bank</td><td>2026 Pbtpc Winter Intern</td><td>Hong Kong</td><td>2026-12-25</td></tr>
 <tr><td>FINN Partners</td><td>Internship Program (hong Kong) (at Least Three Working Days)</td><td>Hong Kong</td><td>2026-12-25</td></tr>
 <tr><td>DBS Bank</td><td>Cdd Specialist, Know Your Customer, Sme Banking</td><td>Hong Kong</td><td>2026-12-25</td></tr>
+<tr><td>MARSH MCLENNAN</td><td>Health & Benefits Consulting Intern (6-months Internship)</td><td>Hong Kong</td><td>2026-12-26</td></tr>
+<tr><td>STANDARD CHARTERED BANK (SINGAPORE) LIMITED</td><td>Quantitative Developer (Singapore, Hong Kong)</td><td>Singapore +1</td><td>2026-12-26</td></tr>
 </table>
