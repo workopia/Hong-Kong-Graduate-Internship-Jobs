@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-26",
- "count": 133,
+ "asOf": "2026-12-27",
+ "count": 130,
  "jobs": {
   "d3edf8a9fd5c7b8ed73b07e520fac12b": {
    "id": "d3edf8a9fd5c7b8ed73b07e520fac12b",
@@ -396,24 +396,6 @@
    "id": "410e3191aebb5fb8c1bcbeb30f0bd5e8",
    "company": "The Estée Lauder Companies Inc.",
    "role": "Retail & Education Intern, EDPFM & Kilian Paris, APAC",
-   "location": "Hong Kong"
-  },
-  "4bb0ddea282423c6639004bbffe94178": {
-   "id": "4bb0ddea282423c6639004bbffe94178",
-   "company": "sunriseatwolfchase.com",
-   "role": "Hsu Internship",
-   "location": "Hong Kong"
-  },
-  "eaba445700df2a02a0f286d5dbe12650": {
-   "id": "eaba445700df2a02a0f286d5dbe12650",
-   "company": "LGT Crestone Wealth Management Limited",
-   "role": "Intern, Investment Solutions",
-   "location": "Hong Kong"
-  },
-  "779ba6aad6b74827576cf1707f6067dc": {
-   "id": "779ba6aad6b74827576cf1707f6067dc",
-   "company": "AIA Australia",
-   "role": "2027 2h Actuarial Internship Programme, Aia Group Office",
    "location": "Hong Kong"
   },
   "370314867e7c95570bc609ffb45e6e13": {
