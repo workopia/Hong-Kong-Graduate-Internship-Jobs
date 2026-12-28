@@ -636,4 +636,5 @@
 <tr><td>sunriseatwolfchase.com</td><td>Hsu Internship</td><td>Hong Kong</td><td>2026-12-27</td></tr>
 <tr><td>LGT Crestone Wealth Management Limited</td><td>Intern, Investment Solutions</td><td>Hong Kong</td><td>2026-12-27</td></tr>
 <tr><td>AIA Australia</td><td>2027 2h Actuarial Internship Programme, Aia Group Office</td><td>Hong Kong</td><td>2026-12-27</td></tr>
+<tr><td>The Estée Lauder Companies Inc.</td><td>Retail & Education Intern, EDPFM & Kilian Paris, APAC</td><td>Hong Kong</td><td>2026-12-28</td></tr>
 </table>

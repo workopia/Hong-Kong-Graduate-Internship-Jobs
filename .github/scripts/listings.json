@@ -9,11 +9,11 @@
   "site_slug": "hong-kong",
   "lang": "en",
   "site_live": false,
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "window_days": 60,
   "total_site_jobs_str": "8.0M+",
-  "country_live_total": 993,
-  "generated_at": "2026-12-27T00:08:23.576Z"
+  "country_live_total": 996,
+  "generated_at": "2026-12-28T00:10:15.669Z"
  },
  "categories": [
   {
@@ -74,6 +74,23 @@
   }
  ],
  "listings": [
+  {
+   "salary_display": null,
+   "id": "c559a1ede92b8bc62a050e21fc4b3f5f",
+   "source": "Workopia",
+   "company_name": "AIA Group",
+   "company_hi_slug": "aia-group",
+   "title": "Business Process Analyst, Intern",
+   "location": "Hong Kong",
+   "skills": "Business Process Mappi, Process Documentation",
+   "sponsorship": false,
+   "hot": false,
+   "date_posted": "2026-12-27T11:49:07.066Z",
+   "active": true,
+   "url": "https://workopia.io/jobs/c559a1ede92b8bc62a050e21fc4b3f5f",
+   "category": "grad",
+   "tier": "Intern"
+  },
   {
    "salary_display": null,
    "id": "d3edf8a9fd5c7b8ed73b07e520fac12b",
@@ -1181,23 +1198,6 @@
   },
   {
    "salary_display": null,
-   "id": "410e3191aebb5fb8c1bcbeb30f0bd5e8",
-   "source": "Workopia",
-   "company_name": "The Estée Lauder Companies Inc.",
-   "company_hi_slug": "the-estee-lauder-companies",
-   "title": "Retail & Education Intern, EDPFM & Kilian Paris, APAC",
-   "location": "Hong Kong",
-   "skills": "Retail Activations, VM Plans Coordination",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-10-28T00:26:35.000Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/410e3191aebb5fb8c1bcbeb30f0bd5e8",
-   "category": "grad",
-   "tier": "Intern"
-  },
-  {
-   "salary_display": null,
    "id": "370314867e7c95570bc609ffb45e6e13",
    "source": "Workopia",
    "company_name": "Rolls-Royce",
@@ -1806,6 +1806,23 @@
    "active": true,
    "url": "https://workopia.io/jobs/c5be51bb3d6a572b7591428d2916c148",
    "category": "trades",
+   "tier": "Entry-level"
+  },
+  {
+   "salary_display": "HK$17k–25k/mo*",
+   "id": "293595f59b3e8e08c811e61a2734c881",
+   "source": "Workopia",
+   "company_name": "Aloyoga Inc",
+   "company_hi_slug": "aloyoga",
+   "title": "Sales Associate (full-time) - K11 Musea",
+   "location": "Hong Kong",
+   "skills": "Retail sales, Customer engagement",
+   "sponsorship": false,
+   "hot": false,
+   "date_posted": "2026-12-27T13:50:32.000Z",
+   "active": true,
+   "url": "https://workopia.io/jobs/293595f59b3e8e08c811e61a2734c881",
+   "category": "sales",
    "tier": "Entry-level"
   },
   {

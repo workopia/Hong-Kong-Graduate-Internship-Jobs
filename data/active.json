@@ -1,7 +1,13 @@
 {
- "asOf": "2026-12-27",
- "count": 130,
+ "asOf": "2026-12-28",
+ "count": 131,
  "jobs": {
+  "c559a1ede92b8bc62a050e21fc4b3f5f": {
+   "id": "c559a1ede92b8bc62a050e21fc4b3f5f",
+   "company": "AIA Group",
+   "role": "Business Process Analyst, Intern",
+   "location": "Hong Kong"
+  },
   "d3edf8a9fd5c7b8ed73b07e520fac12b": {
    "id": "d3edf8a9fd5c7b8ed73b07e520fac12b",
    "company": "AIA Australia Limited",
@@ -392,12 +398,6 @@
    "role": "Intern, Wholesale Banking Group",
    "location": "Hong Kong"
   },
-  "410e3191aebb5fb8c1bcbeb30f0bd5e8": {
-   "id": "410e3191aebb5fb8c1bcbeb30f0bd5e8",
-   "company": "The Estée Lauder Companies Inc.",
-   "role": "Retail & Education Intern, EDPFM & Kilian Paris, APAC",
-   "location": "Hong Kong"
-  },
   "370314867e7c95570bc609ffb45e6e13": {
    "id": "370314867e7c95570bc609ffb45e6e13",
    "company": "Rolls-Royce",
@@ -612,6 +612,12 @@
    "id": "c5be51bb3d6a572b7591428d2916c148",
    "company": "Building Engines",
    "role": "Technician",
+   "location": "Hong Kong"
+  },
+  "293595f59b3e8e08c811e61a2734c881": {
+   "id": "293595f59b3e8e08c811e61a2734c881",
+   "company": "Aloyoga Inc",
+   "role": "Sales Associate (full-time) - K11 Musea",
    "location": "Hong Kong"
   },
   "d7dffb35c30af95874c9d733c46c2a00": {
