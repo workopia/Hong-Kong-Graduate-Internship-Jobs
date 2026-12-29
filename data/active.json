@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-28",
- "count": 131,
+ "asOf": "2026-12-29",
+ "count": 125,
  "jobs": {
   "c559a1ede92b8bc62a050e21fc4b3f5f": {
    "id": "c559a1ede92b8bc62a050e21fc4b3f5f",
@@ -380,24 +380,6 @@
    "role": "Underwriting Intern",
    "location": "Hong Kong"
   },
-  "79f2987c5b43bf84cd8934d973ae37eb": {
-   "id": "79f2987c5b43bf84cd8934d973ae37eb",
-   "company": "adidas AG",
-   "role": "Intern Product Development & Sourcing (digital Transformation)",
-   "location": "Hong Kong"
-  },
-  "1dde7f496d7e1544c75e65523d591a08": {
-   "id": "1dde7f496d7e1544c75e65523d591a08",
-   "company": "Estée Lauder",
-   "role": "Retail & Education Intern, Edpfm & Kilian Paris, Apac",
-   "location": "Hong Kong"
-  },
-  "5b51ad811f903aa06c4312f9283f699e": {
-   "id": "5b51ad811f903aa06c4312f9283f699e",
-   "company": "China CITIC Bank International Ltd",
-   "role": "Intern, Wholesale Banking Group",
-   "location": "Hong Kong"
-  },
   "370314867e7c95570bc609ffb45e6e13": {
    "id": "370314867e7c95570bc609ffb45e6e13",
    "company": "Rolls-Royce",
@@ -480,12 +462,6 @@
    "id": "8af46b6d6658a6d2a82685e7c12504d9",
    "company": "HSBC",
    "role": "Data Scientist",
-   "location": "Hong Kong"
-  },
-  "cf3ecca7238cebae9ed6ae46293cacce": {
-   "id": "cf3ecca7238cebae9ed6ae46293cacce",
-   "company": "Hong Kong Productivity Council",
-   "role": "Assistant Engineer, Embodied Ai",
    "location": "Hong Kong"
   },
   "a02a6e7e18b425d1b0bd9418d0e742d8": {
@@ -668,12 +644,6 @@
    "role": "Seasonal Goodies - Temporary Counter Assistant (臨時銷售助理)",
    "location": "Hong Kong"
   },
-  "34ad04127adba372f511d4edafe2e5df": {
-   "id": "34ad04127adba372f511d4edafe2e5df",
-   "company": "Kering",
-   "role": "Bottega Veneta Part Time Sales",
-   "location": "Hong Kong"
-  },
   "19489cda4f2f36a6ed9ab5f3485c3ed0": {
    "id": "19489cda4f2f36a6ed9ab5f3485c3ed0",
    "company": "Hong Kong Jockey Club -THE-",
@@ -780,12 +750,6 @@
    "id": "0f07a7d4155b5457680d6b20fa6593f5",
    "company": "The University of Hong Kong",
    "role": "Clerk Ii, Masters Programmes (holding The Functional Title Of Executive Assistant)",
-   "location": "Hong Kong"
-  },
-  "8b738f26668f9486a6e036272c0e731e": {
-   "id": "8b738f26668f9486a6e036272c0e731e",
-   "company": "Airbus SE",
-   "role": "Executive Assistant",
    "location": "Hong Kong"
   }
  }

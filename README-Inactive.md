@@ -637,4 +637,10 @@
 <tr><td>LGT Crestone Wealth Management Limited</td><td>Intern, Investment Solutions</td><td>Hong Kong</td><td>2026-12-27</td></tr>
 <tr><td>AIA Australia</td><td>2027 2h Actuarial Internship Programme, Aia Group Office</td><td>Hong Kong</td><td>2026-12-27</td></tr>
 <tr><td>The Estée Lauder Companies Inc.</td><td>Retail & Education Intern, EDPFM & Kilian Paris, APAC</td><td>Hong Kong</td><td>2026-12-28</td></tr>
+<tr><td>adidas AG</td><td>Intern Product Development & Sourcing (digital Transformation)</td><td>Hong Kong</td><td>2026-12-29</td></tr>
+<tr><td>Estée Lauder</td><td>Retail & Education Intern, Edpfm & Kilian Paris, Apac</td><td>Hong Kong</td><td>2026-12-29</td></tr>
+<tr><td>China CITIC Bank International Ltd</td><td>Intern, Wholesale Banking Group</td><td>Hong Kong</td><td>2026-12-29</td></tr>
+<tr><td>Hong Kong Productivity Council</td><td>Assistant Engineer, Embodied Ai</td><td>Hong Kong</td><td>2026-12-29</td></tr>
+<tr><td>Kering</td><td>Bottega Veneta Part Time Sales</td><td>Hong Kong</td><td>2026-12-29</td></tr>
+<tr><td>Airbus SE</td><td>Executive Assistant</td><td>Hong Kong</td><td>2026-12-29</td></tr>
 </table>
