@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-29",
- "count": 125,
+ "asOf": "2026-12-30",
+ "count": 124,
  "jobs": {
   "c559a1ede92b8bc62a050e21fc4b3f5f": {
    "id": "c559a1ede92b8bc62a050e21fc4b3f5f",
@@ -379,12 +379,6 @@
    "company": "SCOR",
    "role": "Underwriting Intern",
    "location": "Hong Kong"
-  },
-  "370314867e7c95570bc609ffb45e6e13": {
-   "id": "370314867e7c95570bc609ffb45e6e13",
-   "company": "Rolls-Royce",
-   "role": "null",
-   "location": "Field Services / / China / / Hong Kong /"
   },
   "43b27c69cb62aac153927020aacc649a": {
    "id": "43b27c69cb62aac153927020aacc649a",

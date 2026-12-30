@@ -9,11 +9,11 @@
   "site_slug": "hong-kong",
   "lang": "en",
   "site_live": false,
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "window_days": 60,
   "total_site_jobs_str": "8.0M+",
-  "country_live_total": 993,
-  "generated_at": "2026-12-29T00:09:44.123Z"
+  "country_live_total": 991,
+  "generated_at": "2026-12-30T00:09:19.539Z"
  },
  "categories": [
   {
@@ -1142,23 +1142,6 @@
    "date_posted": "2026-11-02T08:50:19.093Z",
    "active": true,
    "url": "https://workopia.io/jobs/94737a09bc4fa5deea57b35438e3f668",
-   "category": "grad",
-   "tier": "Intern"
-  },
-  {
-   "salary_display": null,
-   "id": "370314867e7c95570bc609ffb45e6e13",
-   "source": "Workopia",
-   "company_name": "Rolls-Royce",
-   "company_hi_slug": "rolls-royce",
-   "title": "null",
-   "location": "Field Services / / China / / Hong Kong /",
-   "skills": "—",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": null,
-   "active": true,
-   "url": "https://workopia.io/jobs/370314867e7c95570bc609ffb45e6e13",
    "category": "grad",
    "tier": "Intern"
   },

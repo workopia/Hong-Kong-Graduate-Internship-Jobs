@@ -643,4 +643,5 @@
 <tr><td>Hong Kong Productivity Council</td><td>Assistant Engineer, Embodied Ai</td><td>Hong Kong</td><td>2026-12-29</td></tr>
 <tr><td>Kering</td><td>Bottega Veneta Part Time Sales</td><td>Hong Kong</td><td>2026-12-29</td></tr>
 <tr><td>Airbus SE</td><td>Executive Assistant</td><td>Hong Kong</td><td>2026-12-29</td></tr>
+<tr><td>Rolls-Royce</td><td>null</td><td>Field Services / / China / / Hong Kong /</td><td>2026-12-30</td></tr>
 </table>
