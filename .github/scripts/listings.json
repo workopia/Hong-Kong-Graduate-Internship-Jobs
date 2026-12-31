@@ -9,11 +9,11 @@
   "site_slug": "hong-kong",
   "lang": "en",
   "site_live": false,
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "window_days": 60,
   "total_site_jobs_str": "8.0M+",
   "country_live_total": 991,
-  "generated_at": "2026-12-30T00:09:19.539Z"
+  "generated_at": "2026-12-31T00:05:36.861Z"
  },
  "categories": [
   {
@@ -76,6 +76,23 @@
  "listings": [
   {
    "salary_display": null,
+   "id": "57870b9e48d9d3dfef84505402460cde",
+   "source": "Workopia",
+   "company_name": "Richemont",
+   "company_hi_slug": "richemont",
+   "title": "Intern",
+   "location": "Hong Kong",
+   "skills": "Visual Merchandising, Administrative Support",
+   "sponsorship": false,
+   "hot": false,
+   "date_posted": "2026-12-30T21:28:31.789Z",
+   "active": true,
+   "url": "https://workopia.io/jobs/57870b9e48d9d3dfef84505402460cde",
+   "category": "grad",
+   "tier": "Intern"
+  },
+  {
+   "salary_display": null,
    "id": "c559a1ede92b8bc62a050e21fc4b3f5f",
    "source": "Workopia",
    "company_name": "AIA Group",
@@ -105,23 +122,6 @@
    "date_posted": "2026-12-23T05:03:52.905Z",
    "active": true,
    "url": "https://workopia.io/jobs/d3edf8a9fd5c7b8ed73b07e520fac12b",
-   "category": "grad",
-   "tier": "Intern"
-  },
-  {
-   "salary_display": null,
-   "id": "d9ff3c8ae480c798db0bfcbc967fceb2",
-   "source": "Workopia",
-   "company_name": "Richemont",
-   "company_hi_slug": "richemont",
-   "title": "Intern",
-   "location": "Hong Kong",
-   "skills": "Collection Merchandisi, Data Analysis",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-12-22T14:47:27.257Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/d9ff3c8ae480c798db0bfcbc967fceb2",
    "category": "grad",
    "tier": "Intern"
   },
@@ -1470,6 +1470,23 @@
   },
   {
    "salary_display": "HK$20k–32k/mo*",
+   "id": "2bdafaeed07e561e6460d32d02969c7d",
+   "source": "Workopia",
+   "company_name": "Barclays Bank PLC",
+   "company_hi_slug": "barclays-bank-plc",
+   "title": "Equities Compliance Specialist - Vp",
+   "location": "Hong Kong",
+   "skills": "Compliance oversight, Data-driven analysis",
+   "sponsorship": false,
+   "hot": false,
+   "date_posted": "2026-12-30T13:19:17.626Z",
+   "active": true,
+   "url": "https://workopia.io/jobs/2bdafaeed07e561e6460d32d02969c7d",
+   "category": "finance",
+   "tier": "Entry-level"
+  },
+  {
+   "salary_display": "HK$20k–32k/mo*",
    "id": "ee0a2f4210645cede81c0f15e1abf595",
    "source": "Workopia",
    "company_name": "Gravitas Recruitment Group",
@@ -1669,23 +1686,6 @@
    "date_posted": "2026-11-02T14:44:00.000Z",
    "active": true,
    "url": "https://workopia.io/jobs/1a37a825701ee9c7a13260f096725dba",
-   "category": "finance",
-   "tier": "Entry-level"
-  },
-  {
-   "salary_display": "HK$20k–32k/mo*",
-   "id": "fbe25b14c3f4f19098505133b3120710",
-   "source": "Workopia",
-   "company_name": "Qube Research And Technology",
-   "company_hi_slug": "qube-research-and-technology",
-   "title": "Quantitative Developer - Production",
-   "location": "Hong Kong",
-   "skills": "Python programming, systems design",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-10-31T09:53:45.000Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/fbe25b14c3f4f19098505133b3120710",
    "category": "finance",
    "tier": "Entry-level"
   },

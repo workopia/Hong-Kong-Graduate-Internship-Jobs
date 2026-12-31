@@ -1,7 +1,13 @@
 {
- "asOf": "2026-12-30",
+ "asOf": "2026-12-31",
  "count": 124,
  "jobs": {
+  "57870b9e48d9d3dfef84505402460cde": {
+   "id": "57870b9e48d9d3dfef84505402460cde",
+   "company": "Richemont",
+   "role": "Intern",
+   "location": "Hong Kong"
+  },
   "c559a1ede92b8bc62a050e21fc4b3f5f": {
    "id": "c559a1ede92b8bc62a050e21fc4b3f5f",
    "company": "AIA Group",
@@ -12,12 +18,6 @@
    "id": "d3edf8a9fd5c7b8ed73b07e520fac12b",
    "company": "AIA Australia Limited",
    "role": "Internal Audit Data Analytics, Intern",
-   "location": "Hong Kong"
-  },
-  "d9ff3c8ae480c798db0bfcbc967fceb2": {
-   "id": "d9ff3c8ae480c798db0bfcbc967fceb2",
-   "company": "Richemont",
-   "role": "Intern",
    "location": "Hong Kong"
   },
   "f8df6a198708e5cf61e9aaba6b855943": {
@@ -494,6 +494,12 @@
    "role": "Actuarial Internship - General Insurance & Health",
    "location": "Hong Kong"
   },
+  "2bdafaeed07e561e6460d32d02969c7d": {
+   "id": "2bdafaeed07e561e6460d32d02969c7d",
+   "company": "Barclays Bank PLC",
+   "role": "Equities Compliance Specialist - Vp",
+   "location": "Hong Kong"
+  },
   "ee0a2f4210645cede81c0f15e1abf595": {
    "id": "ee0a2f4210645cede81c0f15e1abf595",
    "company": "Gravitas Recruitment Group",
@@ -564,12 +570,6 @@
    "id": "1a37a825701ee9c7a13260f096725dba",
    "company": "AXA UK",
    "role": "Assistant Business Analyst (1-year Contract)",
-   "location": "Hong Kong"
-  },
-  "fbe25b14c3f4f19098505133b3120710": {
-   "id": "fbe25b14c3f4f19098505133b3120710",
-   "company": "Qube Research And Technology",
-   "role": "Quantitative Developer - Production",
    "location": "Hong Kong"
   },
   "a94a338e2c0a720f6fd6875184c95430": {
