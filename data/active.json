@@ -1,7 +1,19 @@
 {
- "asOf": "2026-12-31",
- "count": 124,
+ "asOf": "2027-01-01",
+ "count": 127,
  "jobs": {
+  "fb168181b23e1f529a1f08aee65aab24": {
+   "id": "fb168181b23e1f529a1f08aee65aab24",
+   "company": "Huatai Securities (HK)",
+   "role": "Finance - Campus Intern",
+   "location": "Hong Kong"
+  },
+  "bed11b63c9e57d8d56f5067731f88050": {
+   "id": "bed11b63c9e57d8d56f5067731f88050",
+   "company": "Richemont Australia Pty Ltd",
+   "role": "Intern",
+   "location": "Hong Kong"
+  },
   "57870b9e48d9d3dfef84505402460cde": {
    "id": "57870b9e48d9d3dfef84505402460cde",
    "company": "Richemont",
@@ -72,12 +84,6 @@
    "id": "5b6220ed200e71b51d0b8077284fed84",
    "company": "Puma",
    "role": "Intern Development Apparel",
-   "location": "Hong Kong"
-  },
-  "17780383289b62300e53febd14eef23d": {
-   "id": "17780383289b62300e53febd14eef23d",
-   "company": "Richemont Australia Pty Ltd",
-   "role": "Intern",
    "location": "Hong Kong"
   },
   "490d4e3064657a9d31d3aa8138df2564": {
@@ -494,6 +500,12 @@
    "role": "Actuarial Internship - General Insurance & Health",
    "location": "Hong Kong"
   },
+  "e6b0591c47f921ca5e4fc9e44323637e": {
+   "id": "e6b0591c47f921ca5e4fc9e44323637e",
+   "company": "HKEX",
+   "role": "Business Analyst, Digital Communications (18 Month Contract)",
+   "location": "Hong Kong"
+  },
   "2bdafaeed07e561e6460d32d02969c7d": {
    "id": "2bdafaeed07e561e6460d32d02969c7d",
    "company": "Barclays Bank PLC",
@@ -582,6 +594,12 @@
    "id": "c5be51bb3d6a572b7591428d2916c148",
    "company": "Building Engines",
    "role": "Technician",
+   "location": "Hong Kong"
+  },
+  "092699aefc8401fbbbc0a350114e8b75": {
+   "id": "092699aefc8401fbbbc0a350114e8b75",
+   "company": "Cotton On",
+   "role": "Full Time Retail - Cotton On Lee Theatre Plaza",
    "location": "Hong Kong"
   },
   "293595f59b3e8e08c811e61a2734c881": {

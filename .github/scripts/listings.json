@@ -9,11 +9,11 @@
   "site_slug": "hong-kong",
   "lang": "en",
   "site_live": false,
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "window_days": 60,
   "total_site_jobs_str": "8.0M+",
-  "country_live_total": 991,
-  "generated_at": "2026-12-31T00:05:36.861Z"
+  "country_live_total": 990,
+  "generated_at": "2027-01-01T00:06:05.045Z"
  },
  "categories": [
   {
@@ -74,6 +74,40 @@
   }
  ],
  "listings": [
+  {
+   "salary_display": null,
+   "id": "fb168181b23e1f529a1f08aee65aab24",
+   "source": "Workopia",
+   "company_name": "Huatai Securities (HK)",
+   "company_hi_slug": "huatai-securities-hk",
+   "title": "Finance - Campus Intern",
+   "location": "Hong Kong",
+   "skills": "Financial Analysis, Valuation",
+   "sponsorship": false,
+   "hot": false,
+   "date_posted": "2026-12-31T09:32:24.712Z",
+   "active": true,
+   "url": "https://workopia.io/jobs/fb168181b23e1f529a1f08aee65aab24",
+   "category": "grad",
+   "tier": "Intern"
+  },
+  {
+   "salary_display": null,
+   "id": "bed11b63c9e57d8d56f5067731f88050",
+   "source": "Workopia",
+   "company_name": "Richemont Australia Pty Ltd",
+   "company_hi_slug": "richemont-australia-pty-ltd",
+   "title": "Intern",
+   "location": "Hong Kong",
+   "skills": "Visual Merchandising, Administrative Tasks",
+   "sponsorship": false,
+   "hot": false,
+   "date_posted": "2026-12-30T22:55:59.545Z",
+   "active": true,
+   "url": "https://workopia.io/jobs/bed11b63c9e57d8d56f5067731f88050",
+   "category": "grad",
+   "tier": "Intern"
+  },
   {
    "salary_display": null,
    "id": "57870b9e48d9d3dfef84505402460cde",
@@ -275,23 +309,6 @@
    "date_posted": "2026-12-15T07:48:31.666Z",
    "active": true,
    "url": "https://workopia.io/jobs/5b6220ed200e71b51d0b8077284fed84",
-   "category": "grad",
-   "tier": "Intern"
-  },
-  {
-   "salary_display": null,
-   "id": "17780383289b62300e53febd14eef23d",
-   "source": "Workopia",
-   "company_name": "Richemont Australia Pty Ltd",
-   "company_hi_slug": "richemont-australia-pty-ltd",
-   "title": "Intern",
-   "location": "Hong Kong",
-   "skills": "Cultural heritage, Heritage preservation",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-12-14T17:56:32.595Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/17780383289b62300e53febd14eef23d",
    "category": "grad",
    "tier": "Intern"
   },
@@ -1470,6 +1487,23 @@
   },
   {
    "salary_display": "HK$20k–32k/mo*",
+   "id": "e6b0591c47f921ca5e4fc9e44323637e",
+   "source": "Workopia",
+   "company_name": "HKEX",
+   "company_hi_slug": "hkex",
+   "title": "Business Analyst, Digital Communications (18 Month Contract)",
+   "location": "Hong Kong",
+   "skills": "Business Requirements, Stakeholder Management",
+   "sponsorship": false,
+   "hot": false,
+   "date_posted": "2026-12-31T14:00:34.449Z",
+   "active": true,
+   "url": "https://workopia.io/jobs/e6b0591c47f921ca5e4fc9e44323637e",
+   "category": "finance",
+   "tier": "Entry-level"
+  },
+  {
+   "salary_display": "HK$20k–32k/mo*",
    "id": "2bdafaeed07e561e6460d32d02969c7d",
    "source": "Workopia",
    "company_name": "Barclays Bank PLC",
@@ -1721,6 +1755,23 @@
    "active": true,
    "url": "https://workopia.io/jobs/c5be51bb3d6a572b7591428d2916c148",
    "category": "trades",
+   "tier": "Entry-level"
+  },
+  {
+   "salary_display": "HK$17k–25k/mo*",
+   "id": "092699aefc8401fbbbc0a350114e8b75",
+   "source": "Workopia",
+   "company_name": "Cotton On",
+   "company_hi_slug": "cotton-on",
+   "title": "Full Time Retail - Cotton On Lee Theatre Plaza",
+   "location": "Hong Kong",
+   "skills": "Retail sales, Customer service",
+   "sponsorship": false,
+   "hot": false,
+   "date_posted": "2026-12-30T00:00:00.000Z",
+   "active": true,
+   "url": "https://workopia.io/jobs/092699aefc8401fbbbc0a350114e8b75",
+   "category": "sales",
    "tier": "Entry-level"
   },
   {

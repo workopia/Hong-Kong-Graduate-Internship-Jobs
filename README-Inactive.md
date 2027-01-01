@@ -646,4 +646,5 @@
 <tr><td>Rolls-Royce</td><td>null</td><td>Field Services / / China / / Hong Kong /</td><td>2026-12-30</td></tr>
 <tr><td>Richemont</td><td>Intern</td><td>Hong Kong</td><td>2026-12-31</td></tr>
 <tr><td>Qube Research And Technology</td><td>Quantitative Developer - Production</td><td>Hong Kong</td><td>2026-12-31</td></tr>
+<tr><td>Richemont Australia Pty Ltd</td><td>Intern</td><td>Hong Kong</td><td>2027-01-01</td></tr>
 </table>
