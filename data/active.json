@@ -1,6 +1,6 @@
 {
- "asOf": "2027-01-01",
- "count": 127,
+ "asOf": "2027-01-02",
+ "count": 121,
  "jobs": {
   "fb168181b23e1f529a1f08aee65aab24": {
    "id": "fb168181b23e1f529a1f08aee65aab24",
@@ -362,30 +362,6 @@
    "role": "Placement Intern (6-month Full Time Internship)",
    "location": "Hong Kong"
   },
-  "ffb63359439b72f3692e59ed78ebf28c": {
-   "id": "ffb63359439b72f3692e59ed78ebf28c",
-   "company": "Hermès",
-   "role": "Communications Intern",
-   "location": "Hong Kong Sar"
-  },
-  "d586b7a34bcc7e7c9a254ea8a405425b": {
-   "id": "d586b7a34bcc7e7c9a254ea8a405425b",
-   "company": "SCOR",
-   "role": "Pricing Intern",
-   "location": "Hong Kong"
-  },
-  "44863a84b441a4df64902b54111f9f73": {
-   "id": "44863a84b441a4df64902b54111f9f73",
-   "company": "SCOR",
-   "role": "Catastrophe Risk Intern",
-   "location": "Hong Kong"
-  },
-  "94737a09bc4fa5deea57b35438e3f668": {
-   "id": "94737a09bc4fa5deea57b35438e3f668",
-   "company": "SCOR",
-   "role": "Underwriting Intern",
-   "location": "Hong Kong"
-  },
   "43b27c69cb62aac153927020aacc649a": {
    "id": "43b27c69cb62aac153927020aacc649a",
    "company": "Hyatt Centric",
@@ -578,12 +554,6 @@
    "role": "Actuarial Analyst",
    "location": "Hong Kong"
   },
-  "1a37a825701ee9c7a13260f096725dba": {
-   "id": "1a37a825701ee9c7a13260f096725dba",
-   "company": "AXA UK",
-   "role": "Assistant Business Analyst (1-year Contract)",
-   "location": "Hong Kong"
-  },
   "a94a338e2c0a720f6fd6875184c95430": {
    "id": "a94a338e2c0a720f6fd6875184c95430",
    "company": "JL",
@@ -756,12 +726,6 @@
    "id": "d266e160badc69ec0dd0bcf735f8c046",
    "company": "Citi",
    "role": "Executive Assistant",
-   "location": "Hong Kong"
-  },
-  "0f07a7d4155b5457680d6b20fa6593f5": {
-   "id": "0f07a7d4155b5457680d6b20fa6593f5",
-   "company": "The University of Hong Kong",
-   "role": "Clerk Ii, Masters Programmes (holding The Functional Title Of Executive Assistant)",
    "location": "Hong Kong"
   }
  }

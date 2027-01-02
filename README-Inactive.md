@@ -647,4 +647,10 @@
 <tr><td>Richemont</td><td>Intern</td><td>Hong Kong</td><td>2026-12-31</td></tr>
 <tr><td>Qube Research And Technology</td><td>Quantitative Developer - Production</td><td>Hong Kong</td><td>2026-12-31</td></tr>
 <tr><td>Richemont Australia Pty Ltd</td><td>Intern</td><td>Hong Kong</td><td>2027-01-01</td></tr>
+<tr><td>Hermès</td><td>Communications Intern</td><td>Hong Kong Sar</td><td>2027-01-02</td></tr>
+<tr><td>SCOR</td><td>Pricing Intern</td><td>Hong Kong</td><td>2027-01-02</td></tr>
+<tr><td>SCOR</td><td>Catastrophe Risk Intern</td><td>Hong Kong</td><td>2027-01-02</td></tr>
+<tr><td>SCOR</td><td>Underwriting Intern</td><td>Hong Kong</td><td>2027-01-02</td></tr>
+<tr><td>AXA UK</td><td>Assistant Business Analyst (1-year Contract)</td><td>Hong Kong</td><td>2027-01-02</td></tr>
+<tr><td>The University of Hong Kong</td><td>Clerk Ii, Masters Programmes (holding The Functional Title Of Executive Assistant)</td><td>Hong Kong</td><td>2027-01-02</td></tr>
 </table>
